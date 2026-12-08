@@ -1,0 +1,865 @@
+{
+  "schema_version": 1,
+  "source": {
+    "name": "Bestseller.co.uk",
+    "url": "https://bestseller.co.uk/",
+    "description": "Annual UK book bestseller rankings compared with personal audiobook borrowing events.",
+    "annual_urls": {
+      "2021": [
+        "https://bestseller.co.uk/bestselling-books-2021"
+      ],
+      "2022": [
+        "https://bestseller.co.uk/bestselling-books-2022"
+      ],
+      "2023": [
+        "https://bestseller.co.uk/bestselling-books-2023"
+      ],
+      "2024": [
+        "https://bestseller.co.uk/bestselling-books-2024"
+      ],
+      "2025": [
+        "https://bestseller.co.uk/bestselling-books-2025"
+      ],
+      "2026": [
+        "https://bestseller.co.uk/bestselling-books-2026"
+      ]
+    }
+  },
+  "method": "Same-year reviewed title and author matches; title match takes precedence over author-only. All years pools same-year classifications.",
+  "limitations": [
+    "Missing author metadata and unresolved title variants may underestimate overlap.",
+    "Public records deduplicated by page URL within year; other duplicate editions may remain.",
+    "Book sales rankings are not audiobook borrowing rankings.",
+    "Personal coverage is partial in 2021 and 2026; public 2026 ranking is provisional."
+  ],
+  "by_year": {
+    "All": {
+      "All": {
+        "total_loans": 466,
+        "title_match": 21,
+        "author_only": 10,
+        "no_confirmed_match": 435,
+        "percentages": {
+          "title_match": 4.506437768240343,
+          "author_only": 2.1459227467811157,
+          "no_confirmed_match": 93.34763948497854
+        },
+        "combined_overlap_pct": 6.652360515021459,
+        "public_records": 587,
+        "missing_public_authors": 35,
+        "shared_work_year_pairs": 16,
+        "matched_books": [
+          {
+            "year": 2022,
+            "rank": 15,
+            "title": "Atomic Habits",
+            "author": "James Clear",
+            "loans": 2
+          },
+          {
+            "year": 2022,
+            "rank": 84,
+            "title": "The Book You Wish Your Parents Had Read",
+            "author": "Philippa Perry",
+            "loans": 1
+          },
+          {
+            "year": 2023,
+            "rank": 19,
+            "title": "The Bullet That Missed",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2023,
+            "rank": 29,
+            "title": "Fourth Wing",
+            "author": "Rebecca Yarros",
+            "loans": 1
+          },
+          {
+            "year": 2023,
+            "rank": 34,
+            "title": "The Thursday Murder Club",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2023,
+            "rank": 39,
+            "title": "The Man Who Died Twice",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2023,
+            "rank": 4,
+            "title": "The Last Devil to Die",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2023,
+            "rank": 53,
+            "title": "Atlas: The Story of Pa Salt",
+            "author": "Lucinda Riley, Harry Whittaker",
+            "loans": 1
+          },
+          {
+            "year": 2024,
+            "rank": 14,
+            "title": "Lessons in Chemistry",
+            "author": "Bonnie Garmus",
+            "loans": 2
+          },
+          {
+            "year": 2024,
+            "rank": 35,
+            "title": "Why Has Nobody Told Me This Before?",
+            "author": "Julie Smith",
+            "loans": 3
+          },
+          {
+            "year": 2024,
+            "rank": 58,
+            "title": "Dune",
+            "author": "Frank Herbert",
+            "loans": 2
+          },
+          {
+            "year": 2024,
+            "rank": 80,
+            "title": "A Good Girl's Guide to Murder",
+            "author": "Holly Jackson",
+            "loans": 1
+          },
+          {
+            "year": 2025,
+            "rank": 53,
+            "title": "Entitled",
+            "author": "Andrew Lownie",
+            "loans": 1
+          },
+          {
+            "year": 2025,
+            "rank": 62,
+            "title": "The Thursday Murder Club",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2025,
+            "rank": 87,
+            "title": "The Man Who Died Twice",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2026,
+            "rank": 53,
+            "title": "The Impossible Fortune",
+            "author": "Richard Osman",
+            "loans": 1
+          }
+        ]
+      },
+      "Libby": {
+        "total_loans": 256,
+        "title_match": 8,
+        "author_only": 3,
+        "no_confirmed_match": 245,
+        "percentages": {
+          "title_match": 3.125,
+          "author_only": 1.171875,
+          "no_confirmed_match": 95.703125
+        },
+        "combined_overlap_pct": 4.296875,
+        "public_records": 587,
+        "missing_public_authors": 35,
+        "shared_work_year_pairs": 6,
+        "matched_books": [
+          {
+            "year": 2022,
+            "rank": 15,
+            "title": "Atomic Habits",
+            "author": "James Clear",
+            "loans": 2
+          },
+          {
+            "year": 2022,
+            "rank": 84,
+            "title": "The Book You Wish Your Parents Had Read",
+            "author": "Philippa Perry",
+            "loans": 1
+          },
+          {
+            "year": 2023,
+            "rank": 29,
+            "title": "Fourth Wing",
+            "author": "Rebecca Yarros",
+            "loans": 1
+          },
+          {
+            "year": 2024,
+            "rank": 14,
+            "title": "Lessons in Chemistry",
+            "author": "Bonnie Garmus",
+            "loans": 1
+          },
+          {
+            "year": 2024,
+            "rank": 58,
+            "title": "Dune",
+            "author": "Frank Herbert",
+            "loans": 2
+          },
+          {
+            "year": 2025,
+            "rank": 53,
+            "title": "Entitled",
+            "author": "Andrew Lownie",
+            "loans": 1
+          }
+        ]
+      },
+      "BorrowBox": {
+        "total_loans": 210,
+        "title_match": 13,
+        "author_only": 7,
+        "no_confirmed_match": 190,
+        "percentages": {
+          "title_match": 6.190476190476191,
+          "author_only": 3.3333333333333335,
+          "no_confirmed_match": 90.47619047619048
+        },
+        "combined_overlap_pct": 9.523809523809524,
+        "public_records": 587,
+        "missing_public_authors": 35,
+        "shared_work_year_pairs": 11,
+        "matched_books": [
+          {
+            "year": 2023,
+            "rank": 19,
+            "title": "The Bullet That Missed",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2023,
+            "rank": 34,
+            "title": "The Thursday Murder Club",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2023,
+            "rank": 39,
+            "title": "The Man Who Died Twice",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2023,
+            "rank": 4,
+            "title": "The Last Devil to Die",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2023,
+            "rank": 53,
+            "title": "Atlas: The Story of Pa Salt",
+            "author": "Lucinda Riley, Harry Whittaker",
+            "loans": 1
+          },
+          {
+            "year": 2024,
+            "rank": 14,
+            "title": "Lessons in Chemistry",
+            "author": "Bonnie Garmus",
+            "loans": 1
+          },
+          {
+            "year": 2024,
+            "rank": 35,
+            "title": "Why Has Nobody Told Me This Before?",
+            "author": "Julie Smith",
+            "loans": 3
+          },
+          {
+            "year": 2024,
+            "rank": 80,
+            "title": "A Good Girl's Guide to Murder",
+            "author": "Holly Jackson",
+            "loans": 1
+          },
+          {
+            "year": 2025,
+            "rank": 62,
+            "title": "The Thursday Murder Club",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2025,
+            "rank": 87,
+            "title": "The Man Who Died Twice",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2026,
+            "rank": 53,
+            "title": "The Impossible Fortune",
+            "author": "Richard Osman",
+            "loans": 1
+          }
+        ]
+      }
+    },
+    "2021": {
+      "All": {
+        "total_loans": 9,
+        "title_match": 0,
+        "author_only": 0,
+        "no_confirmed_match": 9,
+        "percentages": {
+          "title_match": 0.0,
+          "author_only": 0.0,
+          "no_confirmed_match": 100.0
+        },
+        "combined_overlap_pct": 0.0,
+        "public_records": 98,
+        "missing_public_authors": 0,
+        "shared_work_year_pairs": 0,
+        "matched_books": []
+      },
+      "Libby": {
+        "total_loans": 9,
+        "title_match": 0,
+        "author_only": 0,
+        "no_confirmed_match": 9,
+        "percentages": {
+          "title_match": 0.0,
+          "author_only": 0.0,
+          "no_confirmed_match": 100.0
+        },
+        "combined_overlap_pct": 0.0,
+        "public_records": 98,
+        "missing_public_authors": 0,
+        "shared_work_year_pairs": 0,
+        "matched_books": []
+      },
+      "BorrowBox": {
+        "total_loans": 0,
+        "title_match": 0,
+        "author_only": 0,
+        "no_confirmed_match": 0,
+        "percentages": {
+          "title_match": null,
+          "author_only": null,
+          "no_confirmed_match": null
+        },
+        "combined_overlap_pct": null,
+        "public_records": 98,
+        "missing_public_authors": 0,
+        "shared_work_year_pairs": 0,
+        "matched_books": []
+      }
+    },
+    "2022": {
+      "All": {
+        "total_loans": 143,
+        "title_match": 3,
+        "author_only": 0,
+        "no_confirmed_match": 140,
+        "percentages": {
+          "title_match": 2.097902097902098,
+          "author_only": 0.0,
+          "no_confirmed_match": 97.9020979020979
+        },
+        "combined_overlap_pct": 2.097902097902098,
+        "public_records": 100,
+        "missing_public_authors": 12,
+        "shared_work_year_pairs": 2,
+        "matched_books": [
+          {
+            "year": 2022,
+            "rank": 15,
+            "title": "Atomic Habits",
+            "author": "James Clear",
+            "loans": 2
+          },
+          {
+            "year": 2022,
+            "rank": 84,
+            "title": "The Book You Wish Your Parents Had Read",
+            "author": "Philippa Perry",
+            "loans": 1
+          }
+        ]
+      },
+      "Libby": {
+        "total_loans": 143,
+        "title_match": 3,
+        "author_only": 0,
+        "no_confirmed_match": 140,
+        "percentages": {
+          "title_match": 2.097902097902098,
+          "author_only": 0.0,
+          "no_confirmed_match": 97.9020979020979
+        },
+        "combined_overlap_pct": 2.097902097902098,
+        "public_records": 100,
+        "missing_public_authors": 12,
+        "shared_work_year_pairs": 2,
+        "matched_books": [
+          {
+            "year": 2022,
+            "rank": 15,
+            "title": "Atomic Habits",
+            "author": "James Clear",
+            "loans": 2
+          },
+          {
+            "year": 2022,
+            "rank": 84,
+            "title": "The Book You Wish Your Parents Had Read",
+            "author": "Philippa Perry",
+            "loans": 1
+          }
+        ]
+      },
+      "BorrowBox": {
+        "total_loans": 0,
+        "title_match": 0,
+        "author_only": 0,
+        "no_confirmed_match": 0,
+        "percentages": {
+          "title_match": null,
+          "author_only": null,
+          "no_confirmed_match": null
+        },
+        "combined_overlap_pct": null,
+        "public_records": 100,
+        "missing_public_authors": 12,
+        "shared_work_year_pairs": 0,
+        "matched_books": []
+      }
+    },
+    "2023": {
+      "All": {
+        "total_loans": 103,
+        "title_match": 6,
+        "author_only": 3,
+        "no_confirmed_match": 94,
+        "percentages": {
+          "title_match": 5.825242718446602,
+          "author_only": 2.912621359223301,
+          "no_confirmed_match": 91.2621359223301
+        },
+        "combined_overlap_pct": 8.737864077669903,
+        "public_records": 98,
+        "missing_public_authors": 13,
+        "shared_work_year_pairs": 6,
+        "matched_books": [
+          {
+            "year": 2023,
+            "rank": 19,
+            "title": "The Bullet That Missed",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2023,
+            "rank": 29,
+            "title": "Fourth Wing",
+            "author": "Rebecca Yarros",
+            "loans": 1
+          },
+          {
+            "year": 2023,
+            "rank": 34,
+            "title": "The Thursday Murder Club",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2023,
+            "rank": 39,
+            "title": "The Man Who Died Twice",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2023,
+            "rank": 4,
+            "title": "The Last Devil to Die",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2023,
+            "rank": 53,
+            "title": "Atlas: The Story of Pa Salt",
+            "author": "Lucinda Riley, Harry Whittaker",
+            "loans": 1
+          }
+        ]
+      },
+      "Libby": {
+        "total_loans": 24,
+        "title_match": 1,
+        "author_only": 2,
+        "no_confirmed_match": 21,
+        "percentages": {
+          "title_match": 4.166666666666667,
+          "author_only": 8.333333333333334,
+          "no_confirmed_match": 87.5
+        },
+        "combined_overlap_pct": 12.5,
+        "public_records": 98,
+        "missing_public_authors": 13,
+        "shared_work_year_pairs": 1,
+        "matched_books": [
+          {
+            "year": 2023,
+            "rank": 29,
+            "title": "Fourth Wing",
+            "author": "Rebecca Yarros",
+            "loans": 1
+          }
+        ]
+      },
+      "BorrowBox": {
+        "total_loans": 79,
+        "title_match": 5,
+        "author_only": 1,
+        "no_confirmed_match": 73,
+        "percentages": {
+          "title_match": 6.329113924050633,
+          "author_only": 1.2658227848101267,
+          "no_confirmed_match": 92.40506329113924
+        },
+        "combined_overlap_pct": 7.594936708860759,
+        "public_records": 98,
+        "missing_public_authors": 13,
+        "shared_work_year_pairs": 5,
+        "matched_books": [
+          {
+            "year": 2023,
+            "rank": 19,
+            "title": "The Bullet That Missed",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2023,
+            "rank": 34,
+            "title": "The Thursday Murder Club",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2023,
+            "rank": 39,
+            "title": "The Man Who Died Twice",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2023,
+            "rank": 4,
+            "title": "The Last Devil to Die",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2023,
+            "rank": 53,
+            "title": "Atlas: The Story of Pa Salt",
+            "author": "Lucinda Riley, Harry Whittaker",
+            "loans": 1
+          }
+        ]
+      }
+    },
+    "2024": {
+      "All": {
+        "total_loans": 108,
+        "title_match": 8,
+        "author_only": 4,
+        "no_confirmed_match": 96,
+        "percentages": {
+          "title_match": 7.407407407407407,
+          "author_only": 3.7037037037037037,
+          "no_confirmed_match": 88.88888888888889
+        },
+        "combined_overlap_pct": 11.11111111111111,
+        "public_records": 98,
+        "missing_public_authors": 9,
+        "shared_work_year_pairs": 4,
+        "matched_books": [
+          {
+            "year": 2024,
+            "rank": 14,
+            "title": "Lessons in Chemistry",
+            "author": "Bonnie Garmus",
+            "loans": 2
+          },
+          {
+            "year": 2024,
+            "rank": 35,
+            "title": "Why Has Nobody Told Me This Before?",
+            "author": "Julie Smith",
+            "loans": 3
+          },
+          {
+            "year": 2024,
+            "rank": 58,
+            "title": "Dune",
+            "author": "Frank Herbert",
+            "loans": 2
+          },
+          {
+            "year": 2024,
+            "rank": 80,
+            "title": "A Good Girl's Guide to Murder",
+            "author": "Holly Jackson",
+            "loans": 1
+          }
+        ]
+      },
+      "Libby": {
+        "total_loans": 50,
+        "title_match": 3,
+        "author_only": 0,
+        "no_confirmed_match": 47,
+        "percentages": {
+          "title_match": 6.0,
+          "author_only": 0.0,
+          "no_confirmed_match": 94.0
+        },
+        "combined_overlap_pct": 6.0,
+        "public_records": 98,
+        "missing_public_authors": 9,
+        "shared_work_year_pairs": 2,
+        "matched_books": [
+          {
+            "year": 2024,
+            "rank": 14,
+            "title": "Lessons in Chemistry",
+            "author": "Bonnie Garmus",
+            "loans": 1
+          },
+          {
+            "year": 2024,
+            "rank": 58,
+            "title": "Dune",
+            "author": "Frank Herbert",
+            "loans": 2
+          }
+        ]
+      },
+      "BorrowBox": {
+        "total_loans": 58,
+        "title_match": 5,
+        "author_only": 4,
+        "no_confirmed_match": 49,
+        "percentages": {
+          "title_match": 8.620689655172415,
+          "author_only": 6.896551724137931,
+          "no_confirmed_match": 84.48275862068965
+        },
+        "combined_overlap_pct": 15.517241379310345,
+        "public_records": 98,
+        "missing_public_authors": 9,
+        "shared_work_year_pairs": 3,
+        "matched_books": [
+          {
+            "year": 2024,
+            "rank": 14,
+            "title": "Lessons in Chemistry",
+            "author": "Bonnie Garmus",
+            "loans": 1
+          },
+          {
+            "year": 2024,
+            "rank": 35,
+            "title": "Why Has Nobody Told Me This Before?",
+            "author": "Julie Smith",
+            "loans": 3
+          },
+          {
+            "year": 2024,
+            "rank": 80,
+            "title": "A Good Girl's Guide to Murder",
+            "author": "Holly Jackson",
+            "loans": 1
+          }
+        ]
+      }
+    },
+    "2025": {
+      "All": {
+        "total_loans": 58,
+        "title_match": 3,
+        "author_only": 3,
+        "no_confirmed_match": 52,
+        "percentages": {
+          "title_match": 5.172413793103448,
+          "author_only": 5.172413793103448,
+          "no_confirmed_match": 89.65517241379311
+        },
+        "combined_overlap_pct": 10.344827586206897,
+        "public_records": 98,
+        "missing_public_authors": 1,
+        "shared_work_year_pairs": 3,
+        "matched_books": [
+          {
+            "year": 2025,
+            "rank": 53,
+            "title": "Entitled",
+            "author": "Andrew Lownie",
+            "loans": 1
+          },
+          {
+            "year": 2025,
+            "rank": 62,
+            "title": "The Thursday Murder Club",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2025,
+            "rank": 87,
+            "title": "The Man Who Died Twice",
+            "author": "Richard Osman",
+            "loans": 1
+          }
+        ]
+      },
+      "Libby": {
+        "total_loans": 19,
+        "title_match": 1,
+        "author_only": 1,
+        "no_confirmed_match": 17,
+        "percentages": {
+          "title_match": 5.2631578947368425,
+          "author_only": 5.2631578947368425,
+          "no_confirmed_match": 89.47368421052632
+        },
+        "combined_overlap_pct": 10.526315789473685,
+        "public_records": 98,
+        "missing_public_authors": 1,
+        "shared_work_year_pairs": 1,
+        "matched_books": [
+          {
+            "year": 2025,
+            "rank": 53,
+            "title": "Entitled",
+            "author": "Andrew Lownie",
+            "loans": 1
+          }
+        ]
+      },
+      "BorrowBox": {
+        "total_loans": 39,
+        "title_match": 2,
+        "author_only": 2,
+        "no_confirmed_match": 35,
+        "percentages": {
+          "title_match": 5.128205128205129,
+          "author_only": 5.128205128205129,
+          "no_confirmed_match": 89.74358974358974
+        },
+        "combined_overlap_pct": 10.256410256410257,
+        "public_records": 98,
+        "missing_public_authors": 1,
+        "shared_work_year_pairs": 2,
+        "matched_books": [
+          {
+            "year": 2025,
+            "rank": 62,
+            "title": "The Thursday Murder Club",
+            "author": "Richard Osman",
+            "loans": 1
+          },
+          {
+            "year": 2025,
+            "rank": 87,
+            "title": "The Man Who Died Twice",
+            "author": "Richard Osman",
+            "loans": 1
+          }
+        ]
+      }
+    },
+    "2026": {
+      "All": {
+        "total_loans": 45,
+        "title_match": 1,
+        "author_only": 0,
+        "no_confirmed_match": 44,
+        "percentages": {
+          "title_match": 2.2222222222222223,
+          "author_only": 0.0,
+          "no_confirmed_match": 97.77777777777777
+        },
+        "combined_overlap_pct": 2.2222222222222223,
+        "public_records": 95,
+        "missing_public_authors": 0,
+        "shared_work_year_pairs": 1,
+        "matched_books": [
+          {
+            "year": 2026,
+            "rank": 53,
+            "title": "The Impossible Fortune",
+            "author": "Richard Osman",
+            "loans": 1
+          }
+        ]
+      },
+      "Libby": {
+        "total_loans": 11,
+        "title_match": 0,
+        "author_only": 0,
+        "no_confirmed_match": 11,
+        "percentages": {
+          "title_match": 0.0,
+          "author_only": 0.0,
+          "no_confirmed_match": 100.0
+        },
+        "combined_overlap_pct": 0.0,
+        "public_records": 95,
+        "missing_public_authors": 0,
+        "shared_work_year_pairs": 0,
+        "matched_books": []
+      },
+      "BorrowBox": {
+        "total_loans": 34,
+        "title_match": 1,
+        "author_only": 0,
+        "no_confirmed_match": 33,
+        "percentages": {
+          "title_match": 2.9411764705882355,
+          "author_only": 0.0,
+          "no_confirmed_match": 97.05882352941177
+        },
+        "combined_overlap_pct": 2.9411764705882355,
+        "public_records": 95,
+        "missing_public_authors": 0,
+        "shared_work_year_pairs": 1,
+        "matched_books": [
+          {
+            "year": 2026,
+            "rank": 53,
+            "title": "The Impossible Fortune",
+            "author": "Richard Osman",
+            "loans": 1
+          }
+        ]
+      }
+    }
+  }
+}

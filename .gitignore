@@ -1,0 +1,62 @@
+node_modules/
+dist/
+build/
+.cache/
+.env*
+.vite/
+vite.config.*.timestamp-*
+*.tsbuildinfo
+*-debug.log*
+logs/
+*.log
+.claude-replay.*
+.tmp-*
+/.figma/design-context/
+
+# Platform-managed agentplat state, not project source. In the
+# client-initiated single-repo workspace layout (make's `Path: "."` spec) the
+# repo root IS the workspace root, so these land inside this repo rather than
+# beside it.
+/.plugins/
+/.opencode-skills/
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Sensitive network captures
+*.har
+private_archive/
+
+# Temporary files
+tmp/
+
+# Local metadata archive
+libby_metadata_raw.zip
+
+# Private coursework datasets and analysis
+/data/
+/scripts/
+/outputs/
+
+# Figma development environment
+/.figma/
+
+# Unused development configuration
+/.mise.toml
+/pnpm-lock.yaml
+/AGENTS.md
+/CLAUDE.md
+
+# Local backups and archives
+*.bak
+*.zip
+*.tar.gz
+*.7z
+
+# Private project documentation
+/PROJECT_PROGRESS.md

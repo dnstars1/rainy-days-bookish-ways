@@ -1,0 +1,953 @@
+{
+  "source": "Confirmed audiobook borrowing events from audiobooks_enriched.csv",
+  "date_min": "2021-11-26",
+  "date_max": "2026-11-01",
+  "total_loans": 466,
+  "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "coverage_note": "Conservative snapshot assumptions; exact export timestamps unverified. Partial months retain recorded events. Unavailable counts are not observed zeros. Combined coverage is complete only when both platforms are complete. Rainfall eligibility is separate.",
+  "monthly": [
+    {
+      "year": 2021,
+      "month": 1,
+      "year_month": "2021-01",
+      "libby": 0,
+      "borrowbox": 0,
+      "total": 0,
+      "coverage": {
+        "libby": "unavailable",
+        "borrowbox": "unavailable",
+        "total": "unavailable"
+      }
+    },
+    {
+      "year": 2021,
+      "month": 2,
+      "year_month": "2021-02",
+      "libby": 0,
+      "borrowbox": 0,
+      "total": 0,
+      "coverage": {
+        "libby": "unavailable",
+        "borrowbox": "unavailable",
+        "total": "unavailable"
+      }
+    },
+    {
+      "year": 2021,
+      "month": 3,
+      "year_month": "2021-03",
+      "libby": 0,
+      "borrowbox": 0,
+      "total": 0,
+      "coverage": {
+        "libby": "unavailable",
+        "borrowbox": "unavailable",
+        "total": "unavailable"
+      }
+    },
+    {
+      "year": 2021,
+      "month": 4,
+      "year_month": "2021-04",
+      "libby": 0,
+      "borrowbox": 0,
+      "total": 0,
+      "coverage": {
+        "libby": "unavailable",
+        "borrowbox": "unavailable",
+        "total": "unavailable"
+      }
+    },
+    {
+      "year": 2021,
+      "month": 5,
+      "year_month": "2021-05",
+      "libby": 0,
+      "borrowbox": 0,
+      "total": 0,
+      "coverage": {
+        "libby": "unavailable",
+        "borrowbox": "unavailable",
+        "total": "unavailable"
+      }
+    },
+    {
+      "year": 2021,
+      "month": 6,
+      "year_month": "2021-06",
+      "libby": 0,
+      "borrowbox": 0,
+      "total": 0,
+      "coverage": {
+        "libby": "unavailable",
+        "borrowbox": "unavailable",
+        "total": "unavailable"
+      }
+    },
+    {
+      "year": 2021,
+      "month": 7,
+      "year_month": "2021-07",
+      "libby": 0,
+      "borrowbox": 0,
+      "total": 0,
+      "coverage": {
+        "libby": "unavailable",
+        "borrowbox": "unavailable",
+        "total": "unavailable"
+      }
+    },
+    {
+      "year": 2021,
+      "month": 8,
+      "year_month": "2021-08",
+      "libby": 0,
+      "borrowbox": 0,
+      "total": 0,
+      "coverage": {
+        "libby": "unavailable",
+        "borrowbox": "unavailable",
+        "total": "unavailable"
+      }
+    },
+    {
+      "year": 2021,
+      "month": 9,
+      "year_month": "2021-09",
+      "libby": 0,
+      "borrowbox": 0,
+      "total": 0,
+      "coverage": {
+        "libby": "unavailable",
+        "borrowbox": "unavailable",
+        "total": "unavailable"
+      }
+    },
+    {
+      "year": 2021,
+      "month": 10,
+      "year_month": "2021-10",
+      "libby": 0,
+      "borrowbox": 0,
+      "total": 0,
+      "coverage": {
+        "libby": "unavailable",
+        "borrowbox": "unavailable",
+        "total": "unavailable"
+      }
+    },
+    {
+      "year": 2021,
+      "month": 11,
+      "year_month": "2021-11",
+      "libby": 3,
+      "borrowbox": 0,
+      "total": 3,
+      "coverage": {
+        "libby": "partial",
+        "borrowbox": "unavailable",
+        "total": "partial"
+      }
+    },
+    {
+      "year": 2021,
+      "month": 12,
+      "year_month": "2021-12",
+      "libby": 6,
+      "borrowbox": 0,
+      "total": 6,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "unavailable",
+        "total": "partial"
+      }
+    },
+    {
+      "year": 2022,
+      "month": 1,
+      "year_month": "2022-01",
+      "libby": 18,
+      "borrowbox": 0,
+      "total": 18,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "unavailable",
+        "total": "partial"
+      }
+    },
+    {
+      "year": 2022,
+      "month": 2,
+      "year_month": "2022-02",
+      "libby": 9,
+      "borrowbox": 0,
+      "total": 9,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "unavailable",
+        "total": "partial"
+      }
+    },
+    {
+      "year": 2022,
+      "month": 3,
+      "year_month": "2022-03",
+      "libby": 9,
+      "borrowbox": 0,
+      "total": 9,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "unavailable",
+        "total": "partial"
+      }
+    },
+    {
+      "year": 2022,
+      "month": 4,
+      "year_month": "2022-04",
+      "libby": 13,
+      "borrowbox": 0,
+      "total": 13,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "unavailable",
+        "total": "partial"
+      }
+    },
+    {
+      "year": 2022,
+      "month": 5,
+      "year_month": "2022-05",
+      "libby": 8,
+      "borrowbox": 0,
+      "total": 8,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "unavailable",
+        "total": "partial"
+      }
+    },
+    {
+      "year": 2022,
+      "month": 6,
+      "year_month": "2022-06",
+      "libby": 17,
+      "borrowbox": 0,
+      "total": 17,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "unavailable",
+        "total": "partial"
+      }
+    },
+    {
+      "year": 2022,
+      "month": 7,
+      "year_month": "2022-07",
+      "libby": 10,
+      "borrowbox": 0,
+      "total": 10,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "unavailable",
+        "total": "partial"
+      }
+    },
+    {
+      "year": 2022,
+      "month": 8,
+      "year_month": "2022-08",
+      "libby": 14,
+      "borrowbox": 0,
+      "total": 14,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "unavailable",
+        "total": "partial"
+      }
+    },
+    {
+      "year": 2022,
+      "month": 9,
+      "year_month": "2022-09",
+      "libby": 11,
+      "borrowbox": 0,
+      "total": 11,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "unavailable",
+        "total": "partial"
+      }
+    },
+    {
+      "year": 2022,
+      "month": 10,
+      "year_month": "2022-10",
+      "libby": 18,
+      "borrowbox": 0,
+      "total": 18,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "unavailable",
+        "total": "partial"
+      }
+    },
+    {
+      "year": 2022,
+      "month": 11,
+      "year_month": "2022-11",
+      "libby": 8,
+      "borrowbox": 0,
+      "total": 8,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "unavailable",
+        "total": "partial"
+      }
+    },
+    {
+      "year": 2022,
+      "month": 12,
+      "year_month": "2022-12",
+      "libby": 8,
+      "borrowbox": 0,
+      "total": 8,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "unavailable",
+        "total": "partial"
+      }
+    },
+    {
+      "year": 2023,
+      "month": 1,
+      "year_month": "2023-01",
+      "libby": 10,
+      "borrowbox": 1,
+      "total": 11,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "partial",
+        "total": "partial"
+      }
+    },
+    {
+      "year": 2023,
+      "month": 2,
+      "year_month": "2023-02",
+      "libby": 0,
+      "borrowbox": 13,
+      "total": 13,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2023,
+      "month": 3,
+      "year_month": "2023-03",
+      "libby": 2,
+      "borrowbox": 6,
+      "total": 8,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2023,
+      "month": 4,
+      "year_month": "2023-04",
+      "libby": 0,
+      "borrowbox": 4,
+      "total": 4,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2023,
+      "month": 5,
+      "year_month": "2023-05",
+      "libby": 0,
+      "borrowbox": 8,
+      "total": 8,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2023,
+      "month": 6,
+      "year_month": "2023-06",
+      "libby": 1,
+      "borrowbox": 10,
+      "total": 11,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2023,
+      "month": 7,
+      "year_month": "2023-07",
+      "libby": 0,
+      "borrowbox": 6,
+      "total": 6,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2023,
+      "month": 8,
+      "year_month": "2023-08",
+      "libby": 0,
+      "borrowbox": 3,
+      "total": 3,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2023,
+      "month": 9,
+      "year_month": "2023-09",
+      "libby": 0,
+      "borrowbox": 11,
+      "total": 11,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2023,
+      "month": 10,
+      "year_month": "2023-10",
+      "libby": 3,
+      "borrowbox": 9,
+      "total": 12,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2023,
+      "month": 11,
+      "year_month": "2023-11",
+      "libby": 7,
+      "borrowbox": 3,
+      "total": 10,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2023,
+      "month": 12,
+      "year_month": "2023-12",
+      "libby": 1,
+      "borrowbox": 5,
+      "total": 6,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2024,
+      "month": 1,
+      "year_month": "2024-01",
+      "libby": 3,
+      "borrowbox": 3,
+      "total": 6,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2024,
+      "month": 2,
+      "year_month": "2024-02",
+      "libby": 5,
+      "borrowbox": 4,
+      "total": 9,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2024,
+      "month": 3,
+      "year_month": "2024-03",
+      "libby": 3,
+      "borrowbox": 10,
+      "total": 13,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2024,
+      "month": 4,
+      "year_month": "2024-04",
+      "libby": 6,
+      "borrowbox": 2,
+      "total": 8,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2024,
+      "month": 5,
+      "year_month": "2024-05",
+      "libby": 3,
+      "borrowbox": 2,
+      "total": 5,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2024,
+      "month": 6,
+      "year_month": "2024-06",
+      "libby": 9,
+      "borrowbox": 1,
+      "total": 10,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2024,
+      "month": 7,
+      "year_month": "2024-07",
+      "libby": 5,
+      "borrowbox": 8,
+      "total": 13,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2024,
+      "month": 8,
+      "year_month": "2024-08",
+      "libby": 6,
+      "borrowbox": 3,
+      "total": 9,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2024,
+      "month": 9,
+      "year_month": "2024-09",
+      "libby": 2,
+      "borrowbox": 6,
+      "total": 8,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2024,
+      "month": 10,
+      "year_month": "2024-10",
+      "libby": 6,
+      "borrowbox": 4,
+      "total": 10,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2024,
+      "month": 11,
+      "year_month": "2024-11",
+      "libby": 1,
+      "borrowbox": 6,
+      "total": 7,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2024,
+      "month": 12,
+      "year_month": "2024-12",
+      "libby": 1,
+      "borrowbox": 9,
+      "total": 10,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2025,
+      "month": 1,
+      "year_month": "2025-01",
+      "libby": 1,
+      "borrowbox": 7,
+      "total": 8,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2025,
+      "month": 2,
+      "year_month": "2025-02",
+      "libby": 0,
+      "borrowbox": 5,
+      "total": 5,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2025,
+      "month": 3,
+      "year_month": "2025-03",
+      "libby": 0,
+      "borrowbox": 3,
+      "total": 3,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2025,
+      "month": 4,
+      "year_month": "2025-04",
+      "libby": 0,
+      "borrowbox": 4,
+      "total": 4,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2025,
+      "month": 5,
+      "year_month": "2025-05",
+      "libby": 0,
+      "borrowbox": 4,
+      "total": 4,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2025,
+      "month": 6,
+      "year_month": "2025-06",
+      "libby": 0,
+      "borrowbox": 3,
+      "total": 3,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2025,
+      "month": 7,
+      "year_month": "2025-07",
+      "libby": 5,
+      "borrowbox": 0,
+      "total": 5,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2025,
+      "month": 8,
+      "year_month": "2025-08",
+      "libby": 0,
+      "borrowbox": 2,
+      "total": 2,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2025,
+      "month": 9,
+      "year_month": "2025-09",
+      "libby": 7,
+      "borrowbox": 4,
+      "total": 11,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2025,
+      "month": 10,
+      "year_month": "2025-10",
+      "libby": 0,
+      "borrowbox": 2,
+      "total": 2,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2025,
+      "month": 11,
+      "year_month": "2025-11",
+      "libby": 4,
+      "borrowbox": 1,
+      "total": 5,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2025,
+      "month": 12,
+      "year_month": "2025-12",
+      "libby": 2,
+      "borrowbox": 4,
+      "total": 6,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2026,
+      "month": 1,
+      "year_month": "2026-01",
+      "libby": 0,
+      "borrowbox": 5,
+      "total": 5,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2026,
+      "month": 2,
+      "year_month": "2026-02",
+      "libby": 1,
+      "borrowbox": 4,
+      "total": 5,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2026,
+      "month": 3,
+      "year_month": "2026-03",
+      "libby": 2,
+      "borrowbox": 4,
+      "total": 6,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2026,
+      "month": 4,
+      "year_month": "2026-04",
+      "libby": 3,
+      "borrowbox": 4,
+      "total": 7,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2026,
+      "month": 5,
+      "year_month": "2026-05",
+      "libby": 2,
+      "borrowbox": 1,
+      "total": 3,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2026,
+      "month": 6,
+      "year_month": "2026-06",
+      "libby": 1,
+      "borrowbox": 3,
+      "total": 4,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2026,
+      "month": 7,
+      "year_month": "2026-07",
+      "libby": 0,
+      "borrowbox": 3,
+      "total": 3,
+      "coverage": {
+        "libby": "complete",
+        "borrowbox": "complete",
+        "total": "complete"
+      }
+    },
+    {
+      "year": 2026,
+      "month": 8,
+      "year_month": "2026-08",
+      "libby": 2,
+      "borrowbox": 3,
+      "total": 5,
+      "coverage": {
+        "libby": "partial",
+        "borrowbox": "complete",
+        "total": "partial"
+      }
+    },
+    {
+      "year": 2026,
+      "month": 9,
+      "year_month": "2026-09",
+      "libby": 0,
+      "borrowbox": 6,
+      "total": 6,
+      "coverage": {
+        "libby": "unavailable",
+        "borrowbox": "complete",
+        "total": "partial"
+      }
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "year_month": "2026-10",
+      "libby": 0,
+      "borrowbox": 0,
+      "total": 0,
+      "coverage": {
+        "libby": "unavailable",
+        "borrowbox": "complete",
+        "total": "partial"
+      }
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "year_month": "2026-11",
+      "libby": 0,
+      "borrowbox": 1,
+      "total": 1,
+      "coverage": {
+        "libby": "unavailable",
+        "borrowbox": "partial",
+        "total": "partial"
+      }
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "year_month": "2026-12",
+      "libby": 0,
+      "borrowbox": 0,
+      "total": 0,
+      "coverage": {
+        "libby": "unavailable",
+        "borrowbox": "unavailable",
+        "total": "unavailable"
+      }
+    }
+  ]
+}

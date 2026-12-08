@@ -1,0 +1,4943 @@
+{
+  "schema_version": 1,
+  "years": [
+    "All years",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+  ],
+  "platforms": [
+    "All platforms",
+    "Libby",
+    "BorrowBox"
+  ],
+  "source": {
+    "provider": "SEPA",
+    "station": "Nigg Headworks",
+    "location": "Aberdeen",
+    "series_id": "58935010",
+    "unit": "mm",
+    "borrowing": "Personal Libby and BorrowBox audiobook loan histories"
+  },
+  "notes": [
+    "Borrowing events, not listening completions.",
+    "Only eligible complete paired months are included; zero loans are retained.",
+    "Platform coverage differs; use common_period for direct comparisons.",
+    "Descriptive associations, not causal or significance claims.",
+    "October 2026 rainfall excluded as likely partial."
+  ],
+  "by_year": {
+    "All years": {
+      "All platforms": {
+        "n": 42,
+        "total_loans": 291,
+        "first_month": "2023-02",
+        "last_month": "2026-07",
+        "points": [
+          {
+            "month": "2023-02",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 24.0,
+            "loans": 13
+          },
+          {
+            "month": "2023-03",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 74.0,
+            "loans": 8
+          },
+          {
+            "month": "2023-04",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 49.2,
+            "loans": 4
+          },
+          {
+            "month": "2023-05",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 45.6,
+            "loans": 8
+          },
+          {
+            "month": "2023-06",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 56.4,
+            "loans": 11
+          },
+          {
+            "month": "2023-07",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 90.2,
+            "loans": 6
+          },
+          {
+            "month": "2023-08",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 48.4,
+            "loans": 3
+          },
+          {
+            "month": "2023-09",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 62.8,
+            "loans": 11
+          },
+          {
+            "month": "2023-10",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 158.8,
+            "loans": 12
+          },
+          {
+            "month": "2023-11",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 10
+          },
+          {
+            "month": "2023-12",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 189.6,
+            "loans": 6
+          },
+          {
+            "month": "2024-01",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 63.0,
+            "loans": 6
+          },
+          {
+            "month": "2024-02",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 66.6,
+            "loans": 9
+          },
+          {
+            "month": "2024-03",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 61.6,
+            "loans": 13
+          },
+          {
+            "month": "2024-04",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 96.0,
+            "loans": 8
+          },
+          {
+            "month": "2024-05",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 37.0,
+            "loans": 5
+          },
+          {
+            "month": "2024-06",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 41.0,
+            "loans": 10
+          },
+          {
+            "month": "2024-07",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 80.8,
+            "loans": 13
+          },
+          {
+            "month": "2024-08",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 76.0,
+            "loans": 9
+          },
+          {
+            "month": "2024-09",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 30.6,
+            "loans": 8
+          },
+          {
+            "month": "2024-10",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 90.2,
+            "loans": 10
+          },
+          {
+            "month": "2024-11",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 31.8,
+            "loans": 7
+          },
+          {
+            "month": "2024-12",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 86.8,
+            "loans": 10
+          },
+          {
+            "month": "2025-01",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 57.8,
+            "loans": 8
+          },
+          {
+            "month": "2025-02",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 39.8,
+            "loans": 5
+          },
+          {
+            "month": "2025-03",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 38.4,
+            "loans": 3
+          },
+          {
+            "month": "2025-04",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 12.4,
+            "loans": 4
+          },
+          {
+            "month": "2025-05",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 36.0,
+            "loans": 4
+          },
+          {
+            "month": "2025-06",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 62.0,
+            "loans": 3
+          },
+          {
+            "month": "2025-07",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 73.4,
+            "loans": 5
+          },
+          {
+            "month": "2025-08",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 31.6,
+            "loans": 2
+          },
+          {
+            "month": "2025-09",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 68.8,
+            "loans": 11
+          },
+          {
+            "month": "2025-10",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 2
+          },
+          {
+            "month": "2025-11",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 108.0,
+            "loans": 5
+          },
+          {
+            "month": "2025-12",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 51.0,
+            "loans": 6
+          },
+          {
+            "month": "2026-01",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 124.4,
+            "loans": 5
+          },
+          {
+            "month": "2026-02",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 83.2,
+            "loans": 5
+          },
+          {
+            "month": "2026-03",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 24.4,
+            "loans": 6
+          },
+          {
+            "month": "2026-04",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 56.2,
+            "loans": 7
+          },
+          {
+            "month": "2026-05",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 29.8,
+            "loans": 3
+          },
+          {
+            "month": "2026-06",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 37.4,
+            "loans": 4
+          },
+          {
+            "month": "2026-07",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 46.6,
+            "loans": 3
+          }
+        ],
+        "pearson": 0.21001635563971657,
+        "spearman": 0.27934705000168464,
+        "regression": {
+          "slope": 0.019063312431059735,
+          "intercept": 5.690545452691464,
+          "r_squared": 0.04410686963618793,
+          "change_per_50mm": 0.9531656215529868,
+          "endpoints": [
+            {
+              "rainfall_mm": 12.4,
+              "loans": 5.926930526836605
+            },
+            {
+              "rainfall_mm": 189.6,
+              "loans": 9.30494948962039
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": null,
+        "status": "descriptive",
+        "insight": "Rainfall shows a weak positive linear association with borrowing (r = 0.21)."
+      },
+      "Libby": {
+        "n": 56,
+        "total_loans": 251,
+        "first_month": "2021-12",
+        "last_month": "2026-07",
+        "points": [
+          {
+            "month": "2021-12",
+            "year": 2021,
+            "season": "Winter",
+            "rainfall_mm": 89.4,
+            "loans": 6
+          },
+          {
+            "month": "2022-01",
+            "year": 2022,
+            "season": "Winter",
+            "rainfall_mm": 27.4,
+            "loans": 18
+          },
+          {
+            "month": "2022-02",
+            "year": 2022,
+            "season": "Winter",
+            "rainfall_mm": 45.4,
+            "loans": 9
+          },
+          {
+            "month": "2022-03",
+            "year": 2022,
+            "season": "Spring",
+            "rainfall_mm": 45.8,
+            "loans": 9
+          },
+          {
+            "month": "2022-04",
+            "year": 2022,
+            "season": "Spring",
+            "rainfall_mm": 61.4,
+            "loans": 13
+          },
+          {
+            "month": "2022-05",
+            "year": 2022,
+            "season": "Spring",
+            "rainfall_mm": 43.4,
+            "loans": 8
+          },
+          {
+            "month": "2022-06",
+            "year": 2022,
+            "season": "Summer",
+            "rainfall_mm": 30.6,
+            "loans": 17
+          },
+          {
+            "month": "2022-07",
+            "year": 2022,
+            "season": "Summer",
+            "rainfall_mm": 53.0,
+            "loans": 10
+          },
+          {
+            "month": "2022-08",
+            "year": 2022,
+            "season": "Summer",
+            "rainfall_mm": 30.0,
+            "loans": 14
+          },
+          {
+            "month": "2022-09",
+            "year": 2022,
+            "season": "Autumn",
+            "rainfall_mm": 108.2,
+            "loans": 11
+          },
+          {
+            "month": "2022-10",
+            "year": 2022,
+            "season": "Autumn",
+            "rainfall_mm": 121.0,
+            "loans": 18
+          },
+          {
+            "month": "2022-11",
+            "year": 2022,
+            "season": "Autumn",
+            "rainfall_mm": 120.6,
+            "loans": 8
+          },
+          {
+            "month": "2022-12",
+            "year": 2022,
+            "season": "Winter",
+            "rainfall_mm": 88.0,
+            "loans": 8
+          },
+          {
+            "month": "2023-01",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 59.4,
+            "loans": 10
+          },
+          {
+            "month": "2023-02",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 24.0,
+            "loans": 0
+          },
+          {
+            "month": "2023-03",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 74.0,
+            "loans": 2
+          },
+          {
+            "month": "2023-04",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 49.2,
+            "loans": 0
+          },
+          {
+            "month": "2023-05",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 45.6,
+            "loans": 0
+          },
+          {
+            "month": "2023-06",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 56.4,
+            "loans": 1
+          },
+          {
+            "month": "2023-07",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 90.2,
+            "loans": 0
+          },
+          {
+            "month": "2023-08",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 48.4,
+            "loans": 0
+          },
+          {
+            "month": "2023-09",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 62.8,
+            "loans": 0
+          },
+          {
+            "month": "2023-10",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 158.8,
+            "loans": 3
+          },
+          {
+            "month": "2023-11",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 7
+          },
+          {
+            "month": "2023-12",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 189.6,
+            "loans": 1
+          },
+          {
+            "month": "2024-01",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 63.0,
+            "loans": 3
+          },
+          {
+            "month": "2024-02",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 66.6,
+            "loans": 5
+          },
+          {
+            "month": "2024-03",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 61.6,
+            "loans": 3
+          },
+          {
+            "month": "2024-04",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 96.0,
+            "loans": 6
+          },
+          {
+            "month": "2024-05",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 37.0,
+            "loans": 3
+          },
+          {
+            "month": "2024-06",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 41.0,
+            "loans": 9
+          },
+          {
+            "month": "2024-07",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 80.8,
+            "loans": 5
+          },
+          {
+            "month": "2024-08",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 76.0,
+            "loans": 6
+          },
+          {
+            "month": "2024-09",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 30.6,
+            "loans": 2
+          },
+          {
+            "month": "2024-10",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 90.2,
+            "loans": 6
+          },
+          {
+            "month": "2024-11",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 31.8,
+            "loans": 1
+          },
+          {
+            "month": "2024-12",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 86.8,
+            "loans": 1
+          },
+          {
+            "month": "2025-01",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 57.8,
+            "loans": 1
+          },
+          {
+            "month": "2025-02",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 39.8,
+            "loans": 0
+          },
+          {
+            "month": "2025-03",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 38.4,
+            "loans": 0
+          },
+          {
+            "month": "2025-04",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 12.4,
+            "loans": 0
+          },
+          {
+            "month": "2025-05",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 36.0,
+            "loans": 0
+          },
+          {
+            "month": "2025-06",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 62.0,
+            "loans": 0
+          },
+          {
+            "month": "2025-07",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 73.4,
+            "loans": 5
+          },
+          {
+            "month": "2025-08",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 31.6,
+            "loans": 0
+          },
+          {
+            "month": "2025-09",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 68.8,
+            "loans": 7
+          },
+          {
+            "month": "2025-10",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 0
+          },
+          {
+            "month": "2025-11",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 108.0,
+            "loans": 4
+          },
+          {
+            "month": "2025-12",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 51.0,
+            "loans": 2
+          },
+          {
+            "month": "2026-01",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 124.4,
+            "loans": 0
+          },
+          {
+            "month": "2026-02",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 83.2,
+            "loans": 1
+          },
+          {
+            "month": "2026-03",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 24.4,
+            "loans": 2
+          },
+          {
+            "month": "2026-04",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 56.2,
+            "loans": 3
+          },
+          {
+            "month": "2026-05",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 29.8,
+            "loans": 2
+          },
+          {
+            "month": "2026-06",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 37.4,
+            "loans": 1
+          },
+          {
+            "month": "2026-07",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 46.6,
+            "loans": 0
+          }
+        ],
+        "pearson": 0.046289938442945044,
+        "spearman": 0.1495365219421221,
+        "regression": {
+          "slope": 0.006590741326584415,
+          "intercept": 4.052426522649553,
+          "r_squared": 0.002142758401051603,
+          "change_per_50mm": 0.32953706632922075,
+          "endpoints": [
+            {
+              "rainfall_mm": 12.4,
+              "loans": 4.1341517150991995
+            },
+            {
+              "rainfall_mm": 189.6,
+              "loans": 5.302031078169957
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": null,
+        "status": "descriptive",
+        "insight": "Rainfall shows a very weak positive linear association with borrowing (r = 0.05)."
+      },
+      "BorrowBox": {
+        "n": 44,
+        "total_loans": 208,
+        "first_month": "2023-02",
+        "last_month": "2026-09",
+        "points": [
+          {
+            "month": "2023-02",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 24.0,
+            "loans": 13
+          },
+          {
+            "month": "2023-03",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 74.0,
+            "loans": 6
+          },
+          {
+            "month": "2023-04",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 49.2,
+            "loans": 4
+          },
+          {
+            "month": "2023-05",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 45.6,
+            "loans": 8
+          },
+          {
+            "month": "2023-06",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 56.4,
+            "loans": 10
+          },
+          {
+            "month": "2023-07",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 90.2,
+            "loans": 6
+          },
+          {
+            "month": "2023-08",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 48.4,
+            "loans": 3
+          },
+          {
+            "month": "2023-09",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 62.8,
+            "loans": 11
+          },
+          {
+            "month": "2023-10",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 158.8,
+            "loans": 9
+          },
+          {
+            "month": "2023-11",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 3
+          },
+          {
+            "month": "2023-12",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 189.6,
+            "loans": 5
+          },
+          {
+            "month": "2024-01",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 63.0,
+            "loans": 3
+          },
+          {
+            "month": "2024-02",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 66.6,
+            "loans": 4
+          },
+          {
+            "month": "2024-03",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 61.6,
+            "loans": 10
+          },
+          {
+            "month": "2024-04",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 96.0,
+            "loans": 2
+          },
+          {
+            "month": "2024-05",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 37.0,
+            "loans": 2
+          },
+          {
+            "month": "2024-06",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 41.0,
+            "loans": 1
+          },
+          {
+            "month": "2024-07",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 80.8,
+            "loans": 8
+          },
+          {
+            "month": "2024-08",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 76.0,
+            "loans": 3
+          },
+          {
+            "month": "2024-09",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 30.6,
+            "loans": 6
+          },
+          {
+            "month": "2024-10",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 90.2,
+            "loans": 4
+          },
+          {
+            "month": "2024-11",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 31.8,
+            "loans": 6
+          },
+          {
+            "month": "2024-12",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 86.8,
+            "loans": 9
+          },
+          {
+            "month": "2025-01",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 57.8,
+            "loans": 7
+          },
+          {
+            "month": "2025-02",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 39.8,
+            "loans": 5
+          },
+          {
+            "month": "2025-03",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 38.4,
+            "loans": 3
+          },
+          {
+            "month": "2025-04",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 12.4,
+            "loans": 4
+          },
+          {
+            "month": "2025-05",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 36.0,
+            "loans": 4
+          },
+          {
+            "month": "2025-06",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 62.0,
+            "loans": 3
+          },
+          {
+            "month": "2025-07",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 73.4,
+            "loans": 0
+          },
+          {
+            "month": "2025-08",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 31.6,
+            "loans": 2
+          },
+          {
+            "month": "2025-09",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 68.8,
+            "loans": 4
+          },
+          {
+            "month": "2025-10",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 2
+          },
+          {
+            "month": "2025-11",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 108.0,
+            "loans": 1
+          },
+          {
+            "month": "2025-12",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 51.0,
+            "loans": 4
+          },
+          {
+            "month": "2026-01",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 124.4,
+            "loans": 5
+          },
+          {
+            "month": "2026-02",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 83.2,
+            "loans": 4
+          },
+          {
+            "month": "2026-03",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 24.4,
+            "loans": 4
+          },
+          {
+            "month": "2026-04",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 56.2,
+            "loans": 4
+          },
+          {
+            "month": "2026-05",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 29.8,
+            "loans": 1
+          },
+          {
+            "month": "2026-06",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 37.4,
+            "loans": 3
+          },
+          {
+            "month": "2026-07",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 46.6,
+            "loans": 3
+          },
+          {
+            "month": "2026-08",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 51.6,
+            "loans": 3
+          },
+          {
+            "month": "2026-09",
+            "year": 2026,
+            "season": "Autumn",
+            "rainfall_mm": 67.8,
+            "loans": 6
+          }
+        ],
+        "pearson": 0.06505625976436256,
+        "spearman": 0.05618512517108674,
+        "regression": {
+          "slope": 0.005432084873919002,
+          "intercept": 4.3757921446352865,
+          "r_squared": 0.004232316934528635,
+          "change_per_50mm": 0.2716042436959501,
+          "endpoints": [
+            {
+              "rainfall_mm": 12.4,
+              "loans": 4.443149997071882
+            },
+            {
+              "rainfall_mm": 189.6,
+              "loans": 5.405715436730329
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": null,
+        "status": "descriptive",
+        "insight": "Rainfall shows a very weak positive linear association with borrowing (r = 0.07)."
+      }
+    },
+    "2021": {
+      "All platforms": {
+        "n": 0,
+        "total_loans": 0,
+        "first_month": null,
+        "last_month": null,
+        "points": [],
+        "pearson": null,
+        "spearman": null,
+        "regression": null,
+        "show_correlation": false,
+        "show_line": false,
+        "warning": null,
+        "status": "empty",
+        "insight": "No comparable months are available for this selection."
+      },
+      "Libby": {
+        "n": 1,
+        "total_loans": 6,
+        "first_month": "2021-12",
+        "last_month": "2021-12",
+        "points": [
+          {
+            "month": "2021-12",
+            "year": 2021,
+            "season": "Winter",
+            "rainfall_mm": 89.4,
+            "loans": 6
+          }
+        ],
+        "pearson": null,
+        "spearman": null,
+        "regression": null,
+        "show_correlation": false,
+        "show_line": false,
+        "warning": null,
+        "status": "insufficient",
+        "insight": "Too few comparable months to display correlation or a fitted trend."
+      },
+      "BorrowBox": {
+        "n": 0,
+        "total_loans": 0,
+        "first_month": null,
+        "last_month": null,
+        "points": [],
+        "pearson": null,
+        "spearman": null,
+        "regression": null,
+        "show_correlation": false,
+        "show_line": false,
+        "warning": null,
+        "status": "empty",
+        "insight": "No comparable months are available for this selection."
+      }
+    },
+    "2022": {
+      "All platforms": {
+        "n": 0,
+        "total_loans": 0,
+        "first_month": null,
+        "last_month": null,
+        "points": [],
+        "pearson": null,
+        "spearman": null,
+        "regression": null,
+        "show_correlation": false,
+        "show_line": false,
+        "warning": null,
+        "status": "empty",
+        "insight": "No comparable months are available for this selection."
+      },
+      "Libby": {
+        "n": 12,
+        "total_loans": 143,
+        "first_month": "2022-01",
+        "last_month": "2022-12",
+        "points": [
+          {
+            "month": "2022-01",
+            "year": 2022,
+            "season": "Winter",
+            "rainfall_mm": 27.4,
+            "loans": 18
+          },
+          {
+            "month": "2022-02",
+            "year": 2022,
+            "season": "Winter",
+            "rainfall_mm": 45.4,
+            "loans": 9
+          },
+          {
+            "month": "2022-03",
+            "year": 2022,
+            "season": "Spring",
+            "rainfall_mm": 45.8,
+            "loans": 9
+          },
+          {
+            "month": "2022-04",
+            "year": 2022,
+            "season": "Spring",
+            "rainfall_mm": 61.4,
+            "loans": 13
+          },
+          {
+            "month": "2022-05",
+            "year": 2022,
+            "season": "Spring",
+            "rainfall_mm": 43.4,
+            "loans": 8
+          },
+          {
+            "month": "2022-06",
+            "year": 2022,
+            "season": "Summer",
+            "rainfall_mm": 30.6,
+            "loans": 17
+          },
+          {
+            "month": "2022-07",
+            "year": 2022,
+            "season": "Summer",
+            "rainfall_mm": 53.0,
+            "loans": 10
+          },
+          {
+            "month": "2022-08",
+            "year": 2022,
+            "season": "Summer",
+            "rainfall_mm": 30.0,
+            "loans": 14
+          },
+          {
+            "month": "2022-09",
+            "year": 2022,
+            "season": "Autumn",
+            "rainfall_mm": 108.2,
+            "loans": 11
+          },
+          {
+            "month": "2022-10",
+            "year": 2022,
+            "season": "Autumn",
+            "rainfall_mm": 121.0,
+            "loans": 18
+          },
+          {
+            "month": "2022-11",
+            "year": 2022,
+            "season": "Autumn",
+            "rainfall_mm": 120.6,
+            "loans": 8
+          },
+          {
+            "month": "2022-12",
+            "year": 2022,
+            "season": "Winter",
+            "rainfall_mm": 88.0,
+            "loans": 8
+          }
+        ],
+        "pearson": -0.1723594797767684,
+        "spearman": -0.25443125738647904,
+        "regression": {
+          "slope": -0.019280515703742437,
+          "intercept": 13.161545297271637,
+          "r_squared": 0.029707790268918233,
+          "change_per_50mm": -0.9640257851871219,
+          "endpoints": [
+            {
+              "rainfall_mm": 27.4,
+              "loans": 12.633259166989093
+            },
+            {
+              "rainfall_mm": 121.0,
+              "loans": 10.828602897118802
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": null,
+        "status": "descriptive",
+        "insight": "Rainfall shows a very weak negative linear association with borrowing (r = -0.17)."
+      },
+      "BorrowBox": {
+        "n": 0,
+        "total_loans": 0,
+        "first_month": null,
+        "last_month": null,
+        "points": [],
+        "pearson": null,
+        "spearman": null,
+        "regression": null,
+        "show_correlation": false,
+        "show_line": false,
+        "warning": null,
+        "status": "empty",
+        "insight": "No comparable months are available for this selection."
+      }
+    },
+    "2023": {
+      "All platforms": {
+        "n": 11,
+        "total_loans": 92,
+        "first_month": "2023-02",
+        "last_month": "2023-12",
+        "points": [
+          {
+            "month": "2023-02",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 24.0,
+            "loans": 13
+          },
+          {
+            "month": "2023-03",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 74.0,
+            "loans": 8
+          },
+          {
+            "month": "2023-04",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 49.2,
+            "loans": 4
+          },
+          {
+            "month": "2023-05",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 45.6,
+            "loans": 8
+          },
+          {
+            "month": "2023-06",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 56.4,
+            "loans": 11
+          },
+          {
+            "month": "2023-07",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 90.2,
+            "loans": 6
+          },
+          {
+            "month": "2023-08",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 48.4,
+            "loans": 3
+          },
+          {
+            "month": "2023-09",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 62.8,
+            "loans": 11
+          },
+          {
+            "month": "2023-10",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 158.8,
+            "loans": 12
+          },
+          {
+            "month": "2023-11",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 10
+          },
+          {
+            "month": "2023-12",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 189.6,
+            "loans": 6
+          }
+        ],
+        "pearson": -0.014234736889419172,
+        "spearman": -0.013730300661787818,
+        "regression": {
+          "slope": -0.0009347318851371924,
+          "intercept": 8.439434621958398,
+          "r_squared": 0.00020262773431090064,
+          "change_per_50mm": -0.04673659425685962,
+          "endpoints": [
+            {
+              "rainfall_mm": 24.0,
+              "loans": 8.417001056715105
+            },
+            {
+              "rainfall_mm": 189.6,
+              "loans": 8.262209456536386
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": "Interpret cautiously: only 11 comparable months.",
+        "status": "small_sample",
+        "insight": "Rainfall shows a very weak negative linear association with borrowing (r = -0.01)."
+      },
+      "Libby": {
+        "n": 12,
+        "total_loans": 24,
+        "first_month": "2023-01",
+        "last_month": "2023-12",
+        "points": [
+          {
+            "month": "2023-01",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 59.4,
+            "loans": 10
+          },
+          {
+            "month": "2023-02",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 24.0,
+            "loans": 0
+          },
+          {
+            "month": "2023-03",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 74.0,
+            "loans": 2
+          },
+          {
+            "month": "2023-04",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 49.2,
+            "loans": 0
+          },
+          {
+            "month": "2023-05",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 45.6,
+            "loans": 0
+          },
+          {
+            "month": "2023-06",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 56.4,
+            "loans": 1
+          },
+          {
+            "month": "2023-07",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 90.2,
+            "loans": 0
+          },
+          {
+            "month": "2023-08",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 48.4,
+            "loans": 0
+          },
+          {
+            "month": "2023-09",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 62.8,
+            "loans": 0
+          },
+          {
+            "month": "2023-10",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 158.8,
+            "loans": 3
+          },
+          {
+            "month": "2023-11",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 7
+          },
+          {
+            "month": "2023-12",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 189.6,
+            "loans": 1
+          }
+        ],
+        "pearson": 0.1222584178238633,
+        "spearman": 0.5647079819651081,
+        "regression": {
+          "slope": 0.0081555315359367,
+          "intercept": 1.3534022747258185,
+          "r_squared": 0.014947120728794339,
+          "change_per_50mm": 0.407776576796835,
+          "endpoints": [
+            {
+              "rainfall_mm": 24.0,
+              "loans": 1.5491350315882992
+            },
+            {
+              "rainfall_mm": 189.6,
+              "loans": 2.8996910539394167
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": null,
+        "status": "descriptive",
+        "insight": "Rainfall shows a very weak positive linear association with borrowing (r = 0.12)."
+      },
+      "BorrowBox": {
+        "n": 11,
+        "total_loans": 78,
+        "first_month": "2023-02",
+        "last_month": "2023-12",
+        "points": [
+          {
+            "month": "2023-02",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 24.0,
+            "loans": 13
+          },
+          {
+            "month": "2023-03",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 74.0,
+            "loans": 6
+          },
+          {
+            "month": "2023-04",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 49.2,
+            "loans": 4
+          },
+          {
+            "month": "2023-05",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 45.6,
+            "loans": 8
+          },
+          {
+            "month": "2023-06",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 56.4,
+            "loans": 10
+          },
+          {
+            "month": "2023-07",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 90.2,
+            "loans": 6
+          },
+          {
+            "month": "2023-08",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 48.4,
+            "loans": 3
+          },
+          {
+            "month": "2023-09",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 62.8,
+            "loans": 11
+          },
+          {
+            "month": "2023-10",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 158.8,
+            "loans": 9
+          },
+          {
+            "month": "2023-11",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 3
+          },
+          {
+            "month": "2023-12",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 189.6,
+            "loans": 5
+          }
+        ],
+        "pearson": -0.241036523547802,
+        "spearman": -0.26940920133656165,
+        "regression": {
+          "slope": -0.015996113557867564,
+          "intercept": 8.388048481237988,
+          "r_squared": 0.05809860568401015,
+          "change_per_50mm": -0.7998056778933782,
+          "endpoints": [
+            {
+              "rainfall_mm": 24.0,
+              "loans": 8.004141755849165
+            },
+            {
+              "rainfall_mm": 189.6,
+              "loans": 5.355185350666297
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": "Interpret cautiously: only 11 comparable months.",
+        "status": "small_sample",
+        "insight": "Rainfall shows a weak negative linear association with borrowing (r = -0.24)."
+      }
+    },
+    "2024": {
+      "All platforms": {
+        "n": 12,
+        "total_loans": 108,
+        "first_month": "2024-01",
+        "last_month": "2024-12",
+        "points": [
+          {
+            "month": "2024-01",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 63.0,
+            "loans": 6
+          },
+          {
+            "month": "2024-02",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 66.6,
+            "loans": 9
+          },
+          {
+            "month": "2024-03",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 61.6,
+            "loans": 13
+          },
+          {
+            "month": "2024-04",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 96.0,
+            "loans": 8
+          },
+          {
+            "month": "2024-05",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 37.0,
+            "loans": 5
+          },
+          {
+            "month": "2024-06",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 41.0,
+            "loans": 10
+          },
+          {
+            "month": "2024-07",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 80.8,
+            "loans": 13
+          },
+          {
+            "month": "2024-08",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 76.0,
+            "loans": 9
+          },
+          {
+            "month": "2024-09",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 30.6,
+            "loans": 8
+          },
+          {
+            "month": "2024-10",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 90.2,
+            "loans": 10
+          },
+          {
+            "month": "2024-11",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 31.8,
+            "loans": 7
+          },
+          {
+            "month": "2024-12",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 86.8,
+            "loans": 10
+          }
+        ],
+        "pearson": 0.4111792435807156,
+        "spearman": 0.396490608168835,
+        "regression": {
+          "slope": 0.04285143027344939,
+          "intercept": 6.281076749149636,
+          "r_squared": 0.16906837035160938,
+          "change_per_50mm": 2.1425715136724697,
+          "endpoints": [
+            {
+              "rainfall_mm": 30.6,
+              "loans": 7.592330515517188
+            },
+            {
+              "rainfall_mm": 96.0,
+              "loans": 10.394814055400778
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": null,
+        "status": "descriptive",
+        "insight": "Rainfall shows a moderate positive linear association with borrowing (r = 0.41)."
+      },
+      "Libby": {
+        "n": 12,
+        "total_loans": 50,
+        "first_month": "2024-01",
+        "last_month": "2024-12",
+        "points": [
+          {
+            "month": "2024-01",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 63.0,
+            "loans": 3
+          },
+          {
+            "month": "2024-02",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 66.6,
+            "loans": 5
+          },
+          {
+            "month": "2024-03",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 61.6,
+            "loans": 3
+          },
+          {
+            "month": "2024-04",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 96.0,
+            "loans": 6
+          },
+          {
+            "month": "2024-05",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 37.0,
+            "loans": 3
+          },
+          {
+            "month": "2024-06",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 41.0,
+            "loans": 9
+          },
+          {
+            "month": "2024-07",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 80.8,
+            "loans": 5
+          },
+          {
+            "month": "2024-08",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 76.0,
+            "loans": 6
+          },
+          {
+            "month": "2024-09",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 30.6,
+            "loans": 2
+          },
+          {
+            "month": "2024-10",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 90.2,
+            "loans": 6
+          },
+          {
+            "month": "2024-11",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 31.8,
+            "loans": 1
+          },
+          {
+            "month": "2024-12",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 86.8,
+            "loans": 1
+          }
+        ],
+        "pearson": 0.27539970951336,
+        "spearman": 0.44135101283428246,
+        "regression": {
+          "slope": 0.028189132126888946,
+          "intercept": 2.3780662332155638,
+          "r_squared": 0.0758450000000429,
+          "change_per_50mm": 1.4094566063444474,
+          "endpoints": [
+            {
+              "rainfall_mm": 30.6,
+              "loans": 3.2406536762983658
+            },
+            {
+              "rainfall_mm": 96.0,
+              "loans": 5.084222917396902
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": null,
+        "status": "descriptive",
+        "insight": "Rainfall shows a weak positive linear association with borrowing (r = 0.28)."
+      },
+      "BorrowBox": {
+        "n": 12,
+        "total_loans": 58,
+        "first_month": "2024-01",
+        "last_month": "2024-12",
+        "points": [
+          {
+            "month": "2024-01",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 63.0,
+            "loans": 3
+          },
+          {
+            "month": "2024-02",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 66.6,
+            "loans": 4
+          },
+          {
+            "month": "2024-03",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 61.6,
+            "loans": 10
+          },
+          {
+            "month": "2024-04",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 96.0,
+            "loans": 2
+          },
+          {
+            "month": "2024-05",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 37.0,
+            "loans": 2
+          },
+          {
+            "month": "2024-06",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 41.0,
+            "loans": 1
+          },
+          {
+            "month": "2024-07",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 80.8,
+            "loans": 8
+          },
+          {
+            "month": "2024-08",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 76.0,
+            "loans": 3
+          },
+          {
+            "month": "2024-09",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 30.6,
+            "loans": 6
+          },
+          {
+            "month": "2024-10",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 90.2,
+            "loans": 4
+          },
+          {
+            "month": "2024-11",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 31.8,
+            "loans": 6
+          },
+          {
+            "month": "2024-12",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 86.8,
+            "loans": 9
+          }
+        ],
+        "pearson": 0.11685829732446705,
+        "spearman": -3.909332941831592e-18,
+        "regression": {
+          "slope": 0.014662298146560445,
+          "intercept": 3.903010515934073,
+          "r_squared": 0.013655861653573464,
+          "change_per_50mm": 0.7331149073280222,
+          "endpoints": [
+            {
+              "rainfall_mm": 30.6,
+              "loans": 4.351676839218823
+            },
+            {
+              "rainfall_mm": 96.0,
+              "loans": 5.3105911380038755
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": null,
+        "status": "descriptive",
+        "insight": "Rainfall shows a very weak positive linear association with borrowing (r = 0.12)."
+      }
+    },
+    "2025": {
+      "All platforms": {
+        "n": 12,
+        "total_loans": 58,
+        "first_month": "2025-01",
+        "last_month": "2025-12",
+        "points": [
+          {
+            "month": "2025-01",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 57.8,
+            "loans": 8
+          },
+          {
+            "month": "2025-02",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 39.8,
+            "loans": 5
+          },
+          {
+            "month": "2025-03",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 38.4,
+            "loans": 3
+          },
+          {
+            "month": "2025-04",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 12.4,
+            "loans": 4
+          },
+          {
+            "month": "2025-05",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 36.0,
+            "loans": 4
+          },
+          {
+            "month": "2025-06",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 62.0,
+            "loans": 3
+          },
+          {
+            "month": "2025-07",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 73.4,
+            "loans": 5
+          },
+          {
+            "month": "2025-08",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 31.6,
+            "loans": 2
+          },
+          {
+            "month": "2025-09",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 68.8,
+            "loans": 11
+          },
+          {
+            "month": "2025-10",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 2
+          },
+          {
+            "month": "2025-11",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 108.0,
+            "loans": 5
+          },
+          {
+            "month": "2025-12",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 51.0,
+            "loans": 6
+          }
+        ],
+        "pearson": 0.16369611398165299,
+        "spearman": 0.2655071036844877,
+        "regression": {
+          "slope": 0.01563772991530354,
+          "intercept": 3.957359829244413,
+          "r_squared": 0.026796417732694255,
+          "change_per_50mm": 0.781886495765177,
+          "endpoints": [
+            {
+              "rainfall_mm": 12.4,
+              "loans": 4.151267680194177
+            },
+            {
+              "rainfall_mm": 108.0,
+              "loans": 5.646234660097195
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": null,
+        "status": "descriptive",
+        "insight": "Rainfall shows a very weak positive linear association with borrowing (r = 0.16)."
+      },
+      "Libby": {
+        "n": 12,
+        "total_loans": 19,
+        "first_month": "2025-01",
+        "last_month": "2025-12",
+        "points": [
+          {
+            "month": "2025-01",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 57.8,
+            "loans": 1
+          },
+          {
+            "month": "2025-02",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 39.8,
+            "loans": 0
+          },
+          {
+            "month": "2025-03",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 38.4,
+            "loans": 0
+          },
+          {
+            "month": "2025-04",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 12.4,
+            "loans": 0
+          },
+          {
+            "month": "2025-05",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 36.0,
+            "loans": 0
+          },
+          {
+            "month": "2025-06",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 62.0,
+            "loans": 0
+          },
+          {
+            "month": "2025-07",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 73.4,
+            "loans": 5
+          },
+          {
+            "month": "2025-08",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 31.6,
+            "loans": 0
+          },
+          {
+            "month": "2025-09",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 68.8,
+            "loans": 7
+          },
+          {
+            "month": "2025-10",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 0
+          },
+          {
+            "month": "2025-11",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 108.0,
+            "loans": 4
+          },
+          {
+            "month": "2025-12",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 51.0,
+            "loans": 2
+          }
+        ],
+        "pearson": 0.5195242337236107,
+        "spearman": 0.6004457652918007,
+        "regression": {
+          "slope": 0.046589038227993734,
+          "intercept": -1.0264292914047826,
+          "r_squared": 0.26990542942610496,
+          "change_per_50mm": 2.3294519113996865,
+          "endpoints": [
+            {
+              "rainfall_mm": 12.4,
+              "loans": -0.44872521737766025
+            },
+            {
+              "rainfall_mm": 108.0,
+              "loans": 4.005186837218541
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": null,
+        "status": "descriptive",
+        "insight": "Rainfall shows a moderate positive linear association with borrowing (r = 0.52)."
+      },
+      "BorrowBox": {
+        "n": 12,
+        "total_loans": 39,
+        "first_month": "2025-01",
+        "last_month": "2025-12",
+        "points": [
+          {
+            "month": "2025-01",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 57.8,
+            "loans": 7
+          },
+          {
+            "month": "2025-02",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 39.8,
+            "loans": 5
+          },
+          {
+            "month": "2025-03",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 38.4,
+            "loans": 3
+          },
+          {
+            "month": "2025-04",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 12.4,
+            "loans": 4
+          },
+          {
+            "month": "2025-05",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 36.0,
+            "loans": 4
+          },
+          {
+            "month": "2025-06",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 62.0,
+            "loans": 3
+          },
+          {
+            "month": "2025-07",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 73.4,
+            "loans": 0
+          },
+          {
+            "month": "2025-08",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 31.6,
+            "loans": 2
+          },
+          {
+            "month": "2025-09",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 68.8,
+            "loans": 4
+          },
+          {
+            "month": "2025-10",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 2
+          },
+          {
+            "month": "2025-11",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 108.0,
+            "loans": 1
+          },
+          {
+            "month": "2025-12",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 51.0,
+            "loans": 4
+          }
+        ],
+        "pearson": -0.44963847153354586,
+        "spearman": -0.4358143566219486,
+        "regression": {
+          "slope": -0.03095130831269019,
+          "intercept": 4.983789120649195,
+          "r_squared": 0.2021747550830233,
+          "change_per_50mm": -1.5475654156345096,
+          "endpoints": [
+            {
+              "rainfall_mm": 12.4,
+              "loans": 4.599992897571837
+            },
+            {
+              "rainfall_mm": 108.0,
+              "loans": 1.641047822878655
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": null,
+        "status": "descriptive",
+        "insight": "Rainfall shows a moderate negative linear association with borrowing (r = -0.45)."
+      }
+    },
+    "2026": {
+      "All platforms": {
+        "n": 7,
+        "total_loans": 33,
+        "first_month": "2026-01",
+        "last_month": "2026-07",
+        "points": [
+          {
+            "month": "2026-01",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 124.4,
+            "loans": 5
+          },
+          {
+            "month": "2026-02",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 83.2,
+            "loans": 5
+          },
+          {
+            "month": "2026-03",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 24.4,
+            "loans": 6
+          },
+          {
+            "month": "2026-04",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 56.2,
+            "loans": 7
+          },
+          {
+            "month": "2026-05",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 29.8,
+            "loans": 3
+          },
+          {
+            "month": "2026-06",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 37.4,
+            "loans": 4
+          },
+          {
+            "month": "2026-07",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 46.6,
+            "loans": 3
+          }
+        ],
+        "pearson": 0.19335180859165937,
+        "spearman": 0.20003306604965965,
+        "regression": {
+          "slope": 0.008168718403655453,
+          "intercept": 4.245167885961501,
+          "r_squared": 0.03738492188566589,
+          "change_per_50mm": 0.40843592018277264,
+          "endpoints": [
+            {
+              "rainfall_mm": 24.4,
+              "loans": 4.444484615010694
+            },
+            {
+              "rainfall_mm": 124.4,
+              "loans": 5.261356455376239
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": "Interpret cautiously: only 7 comparable months.",
+        "status": "small_sample",
+        "insight": "Rainfall shows a very weak positive linear association with borrowing (r = 0.19)."
+      },
+      "Libby": {
+        "n": 7,
+        "total_loans": 9,
+        "first_month": "2026-01",
+        "last_month": "2026-07",
+        "points": [
+          {
+            "month": "2026-01",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 124.4,
+            "loans": 0
+          },
+          {
+            "month": "2026-02",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 83.2,
+            "loans": 1
+          },
+          {
+            "month": "2026-03",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 24.4,
+            "loans": 2
+          },
+          {
+            "month": "2026-04",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 56.2,
+            "loans": 3
+          },
+          {
+            "month": "2026-05",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 29.8,
+            "loans": 2
+          },
+          {
+            "month": "2026-06",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 37.4,
+            "loans": 1
+          },
+          {
+            "month": "2026-07",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 46.6,
+            "loans": 0
+          }
+        ],
+        "pearson": -0.5044551128016748,
+        "spearman": -0.45888943638397023,
+        "regression": {
+          "slope": -0.01585133919891114,
+          "intercept": 2.1960340511374685,
+          "r_squared": 0.2544749608317505,
+          "change_per_50mm": -0.792566959945557,
+          "endpoints": [
+            {
+              "rainfall_mm": 24.4,
+              "loans": 1.8092613746840367
+            },
+            {
+              "rainfall_mm": 124.4,
+              "loans": 0.22412745479292262
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": "Interpret cautiously: only 7 comparable months.",
+        "status": "small_sample",
+        "insight": "Rainfall shows a moderate negative linear association with borrowing (r = -0.50)."
+      },
+      "BorrowBox": {
+        "n": 9,
+        "total_loans": 33,
+        "first_month": "2026-01",
+        "last_month": "2026-09",
+        "points": [
+          {
+            "month": "2026-01",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 124.4,
+            "loans": 5
+          },
+          {
+            "month": "2026-02",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 83.2,
+            "loans": 4
+          },
+          {
+            "month": "2026-03",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 24.4,
+            "loans": 4
+          },
+          {
+            "month": "2026-04",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 56.2,
+            "loans": 4
+          },
+          {
+            "month": "2026-05",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 29.8,
+            "loans": 1
+          },
+          {
+            "month": "2026-06",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 37.4,
+            "loans": 3
+          },
+          {
+            "month": "2026-07",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 46.6,
+            "loans": 3
+          },
+          {
+            "month": "2026-08",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 51.6,
+            "loans": 3
+          },
+          {
+            "month": "2026-09",
+            "year": 2026,
+            "season": "Autumn",
+            "rainfall_mm": 67.8,
+            "loans": 6
+          }
+        ],
+        "pearson": 0.5963195185287847,
+        "spearman": 0.6555622813752364,
+        "regression": {
+          "slope": 0.027248809822099724,
+          "intercept": 2.088052284306356,
+          "r_squared": 0.35559696817840136,
+          "change_per_50mm": 1.362440491104986,
+          "endpoints": [
+            {
+              "rainfall_mm": 24.4,
+              "loans": 2.752923243965589
+            },
+            {
+              "rainfall_mm": 124.4,
+              "loans": 5.477804226175562
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": "Interpret cautiously: only 9 comparable months.",
+        "status": "small_sample",
+        "insight": "Rainfall shows a moderate positive linear association with borrowing (r = 0.60)."
+      }
+    }
+  },
+  "common_period": {
+    "All years": {
+      "All platforms": {
+        "n": 42,
+        "total_loans": 291,
+        "first_month": "2023-02",
+        "last_month": "2026-07",
+        "points": [
+          {
+            "month": "2023-02",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 24.0,
+            "loans": 13
+          },
+          {
+            "month": "2023-03",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 74.0,
+            "loans": 8
+          },
+          {
+            "month": "2023-04",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 49.2,
+            "loans": 4
+          },
+          {
+            "month": "2023-05",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 45.6,
+            "loans": 8
+          },
+          {
+            "month": "2023-06",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 56.4,
+            "loans": 11
+          },
+          {
+            "month": "2023-07",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 90.2,
+            "loans": 6
+          },
+          {
+            "month": "2023-08",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 48.4,
+            "loans": 3
+          },
+          {
+            "month": "2023-09",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 62.8,
+            "loans": 11
+          },
+          {
+            "month": "2023-10",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 158.8,
+            "loans": 12
+          },
+          {
+            "month": "2023-11",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 10
+          },
+          {
+            "month": "2023-12",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 189.6,
+            "loans": 6
+          },
+          {
+            "month": "2024-01",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 63.0,
+            "loans": 6
+          },
+          {
+            "month": "2024-02",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 66.6,
+            "loans": 9
+          },
+          {
+            "month": "2024-03",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 61.6,
+            "loans": 13
+          },
+          {
+            "month": "2024-04",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 96.0,
+            "loans": 8
+          },
+          {
+            "month": "2024-05",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 37.0,
+            "loans": 5
+          },
+          {
+            "month": "2024-06",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 41.0,
+            "loans": 10
+          },
+          {
+            "month": "2024-07",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 80.8,
+            "loans": 13
+          },
+          {
+            "month": "2024-08",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 76.0,
+            "loans": 9
+          },
+          {
+            "month": "2024-09",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 30.6,
+            "loans": 8
+          },
+          {
+            "month": "2024-10",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 90.2,
+            "loans": 10
+          },
+          {
+            "month": "2024-11",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 31.8,
+            "loans": 7
+          },
+          {
+            "month": "2024-12",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 86.8,
+            "loans": 10
+          },
+          {
+            "month": "2025-01",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 57.8,
+            "loans": 8
+          },
+          {
+            "month": "2025-02",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 39.8,
+            "loans": 5
+          },
+          {
+            "month": "2025-03",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 38.4,
+            "loans": 3
+          },
+          {
+            "month": "2025-04",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 12.4,
+            "loans": 4
+          },
+          {
+            "month": "2025-05",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 36.0,
+            "loans": 4
+          },
+          {
+            "month": "2025-06",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 62.0,
+            "loans": 3
+          },
+          {
+            "month": "2025-07",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 73.4,
+            "loans": 5
+          },
+          {
+            "month": "2025-08",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 31.6,
+            "loans": 2
+          },
+          {
+            "month": "2025-09",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 68.8,
+            "loans": 11
+          },
+          {
+            "month": "2025-10",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 2
+          },
+          {
+            "month": "2025-11",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 108.0,
+            "loans": 5
+          },
+          {
+            "month": "2025-12",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 51.0,
+            "loans": 6
+          },
+          {
+            "month": "2026-01",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 124.4,
+            "loans": 5
+          },
+          {
+            "month": "2026-02",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 83.2,
+            "loans": 5
+          },
+          {
+            "month": "2026-03",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 24.4,
+            "loans": 6
+          },
+          {
+            "month": "2026-04",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 56.2,
+            "loans": 7
+          },
+          {
+            "month": "2026-05",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 29.8,
+            "loans": 3
+          },
+          {
+            "month": "2026-06",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 37.4,
+            "loans": 4
+          },
+          {
+            "month": "2026-07",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 46.6,
+            "loans": 3
+          }
+        ],
+        "pearson": 0.21001635563971657,
+        "spearman": 0.27934705000168464,
+        "regression": {
+          "slope": 0.019063312431059735,
+          "intercept": 5.690545452691464,
+          "r_squared": 0.04410686963618793,
+          "change_per_50mm": 0.9531656215529868,
+          "endpoints": [
+            {
+              "rainfall_mm": 12.4,
+              "loans": 5.926930526836605
+            },
+            {
+              "rainfall_mm": 189.6,
+              "loans": 9.30494948962039
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": null,
+        "status": "descriptive",
+        "insight": "Rainfall shows a weak positive linear association with borrowing (r = 0.21)."
+      },
+      "Libby": {
+        "n": 42,
+        "total_loans": 92,
+        "first_month": "2023-02",
+        "last_month": "2026-07",
+        "points": [
+          {
+            "month": "2023-02",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 24.0,
+            "loans": 0
+          },
+          {
+            "month": "2023-03",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 74.0,
+            "loans": 2
+          },
+          {
+            "month": "2023-04",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 49.2,
+            "loans": 0
+          },
+          {
+            "month": "2023-05",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 45.6,
+            "loans": 0
+          },
+          {
+            "month": "2023-06",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 56.4,
+            "loans": 1
+          },
+          {
+            "month": "2023-07",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 90.2,
+            "loans": 0
+          },
+          {
+            "month": "2023-08",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 48.4,
+            "loans": 0
+          },
+          {
+            "month": "2023-09",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 62.8,
+            "loans": 0
+          },
+          {
+            "month": "2023-10",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 158.8,
+            "loans": 3
+          },
+          {
+            "month": "2023-11",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 7
+          },
+          {
+            "month": "2023-12",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 189.6,
+            "loans": 1
+          },
+          {
+            "month": "2024-01",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 63.0,
+            "loans": 3
+          },
+          {
+            "month": "2024-02",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 66.6,
+            "loans": 5
+          },
+          {
+            "month": "2024-03",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 61.6,
+            "loans": 3
+          },
+          {
+            "month": "2024-04",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 96.0,
+            "loans": 6
+          },
+          {
+            "month": "2024-05",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 37.0,
+            "loans": 3
+          },
+          {
+            "month": "2024-06",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 41.0,
+            "loans": 9
+          },
+          {
+            "month": "2024-07",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 80.8,
+            "loans": 5
+          },
+          {
+            "month": "2024-08",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 76.0,
+            "loans": 6
+          },
+          {
+            "month": "2024-09",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 30.6,
+            "loans": 2
+          },
+          {
+            "month": "2024-10",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 90.2,
+            "loans": 6
+          },
+          {
+            "month": "2024-11",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 31.8,
+            "loans": 1
+          },
+          {
+            "month": "2024-12",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 86.8,
+            "loans": 1
+          },
+          {
+            "month": "2025-01",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 57.8,
+            "loans": 1
+          },
+          {
+            "month": "2025-02",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 39.8,
+            "loans": 0
+          },
+          {
+            "month": "2025-03",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 38.4,
+            "loans": 0
+          },
+          {
+            "month": "2025-04",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 12.4,
+            "loans": 0
+          },
+          {
+            "month": "2025-05",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 36.0,
+            "loans": 0
+          },
+          {
+            "month": "2025-06",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 62.0,
+            "loans": 0
+          },
+          {
+            "month": "2025-07",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 73.4,
+            "loans": 5
+          },
+          {
+            "month": "2025-08",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 31.6,
+            "loans": 0
+          },
+          {
+            "month": "2025-09",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 68.8,
+            "loans": 7
+          },
+          {
+            "month": "2025-10",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 0
+          },
+          {
+            "month": "2025-11",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 108.0,
+            "loans": 4
+          },
+          {
+            "month": "2025-12",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 51.0,
+            "loans": 2
+          },
+          {
+            "month": "2026-01",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 124.4,
+            "loans": 0
+          },
+          {
+            "month": "2026-02",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 83.2,
+            "loans": 1
+          },
+          {
+            "month": "2026-03",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 24.4,
+            "loans": 2
+          },
+          {
+            "month": "2026-04",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 56.2,
+            "loans": 3
+          },
+          {
+            "month": "2026-05",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 29.8,
+            "loans": 2
+          },
+          {
+            "month": "2026-06",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 37.4,
+            "loans": 1
+          },
+          {
+            "month": "2026-07",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 46.6,
+            "loans": 0
+          }
+        ],
+        "pearson": 0.20352694432594073,
+        "spearman": 0.3382925935038265,
+        "regression": {
+          "slope": 0.014129428580548827,
+          "intercept": 1.2728707286594054,
+          "r_squared": 0.04142321706665453,
+          "change_per_50mm": 0.7064714290274413,
+          "endpoints": [
+            {
+              "rainfall_mm": 12.4,
+              "loans": 1.448075643058211
+            },
+            {
+              "rainfall_mm": 189.6,
+              "loans": 3.951810387531463
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": null,
+        "status": "descriptive",
+        "insight": "Rainfall shows a weak positive linear association with borrowing (r = 0.20)."
+      },
+      "BorrowBox": {
+        "n": 42,
+        "total_loans": 199,
+        "first_month": "2023-02",
+        "last_month": "2026-07",
+        "points": [
+          {
+            "month": "2023-02",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 24.0,
+            "loans": 13
+          },
+          {
+            "month": "2023-03",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 74.0,
+            "loans": 6
+          },
+          {
+            "month": "2023-04",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 49.2,
+            "loans": 4
+          },
+          {
+            "month": "2023-05",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 45.6,
+            "loans": 8
+          },
+          {
+            "month": "2023-06",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 56.4,
+            "loans": 10
+          },
+          {
+            "month": "2023-07",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 90.2,
+            "loans": 6
+          },
+          {
+            "month": "2023-08",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 48.4,
+            "loans": 3
+          },
+          {
+            "month": "2023-09",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 62.8,
+            "loans": 11
+          },
+          {
+            "month": "2023-10",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 158.8,
+            "loans": 9
+          },
+          {
+            "month": "2023-11",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 3
+          },
+          {
+            "month": "2023-12",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 189.6,
+            "loans": 5
+          },
+          {
+            "month": "2024-01",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 63.0,
+            "loans": 3
+          },
+          {
+            "month": "2024-02",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 66.6,
+            "loans": 4
+          },
+          {
+            "month": "2024-03",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 61.6,
+            "loans": 10
+          },
+          {
+            "month": "2024-04",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 96.0,
+            "loans": 2
+          },
+          {
+            "month": "2024-05",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 37.0,
+            "loans": 2
+          },
+          {
+            "month": "2024-06",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 41.0,
+            "loans": 1
+          },
+          {
+            "month": "2024-07",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 80.8,
+            "loans": 8
+          },
+          {
+            "month": "2024-08",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 76.0,
+            "loans": 3
+          },
+          {
+            "month": "2024-09",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 30.6,
+            "loans": 6
+          },
+          {
+            "month": "2024-10",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 90.2,
+            "loans": 4
+          },
+          {
+            "month": "2024-11",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 31.8,
+            "loans": 6
+          },
+          {
+            "month": "2024-12",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 86.8,
+            "loans": 9
+          },
+          {
+            "month": "2025-01",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 57.8,
+            "loans": 7
+          },
+          {
+            "month": "2025-02",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 39.8,
+            "loans": 5
+          },
+          {
+            "month": "2025-03",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 38.4,
+            "loans": 3
+          },
+          {
+            "month": "2025-04",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 12.4,
+            "loans": 4
+          },
+          {
+            "month": "2025-05",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 36.0,
+            "loans": 4
+          },
+          {
+            "month": "2025-06",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 62.0,
+            "loans": 3
+          },
+          {
+            "month": "2025-07",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 73.4,
+            "loans": 0
+          },
+          {
+            "month": "2025-08",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 31.6,
+            "loans": 2
+          },
+          {
+            "month": "2025-09",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 68.8,
+            "loans": 4
+          },
+          {
+            "month": "2025-10",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 2
+          },
+          {
+            "month": "2025-11",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 108.0,
+            "loans": 1
+          },
+          {
+            "month": "2025-12",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 51.0,
+            "loans": 4
+          },
+          {
+            "month": "2026-01",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 124.4,
+            "loans": 5
+          },
+          {
+            "month": "2026-02",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 83.2,
+            "loans": 4
+          },
+          {
+            "month": "2026-03",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 24.4,
+            "loans": 4
+          },
+          {
+            "month": "2026-04",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 56.2,
+            "loans": 4
+          },
+          {
+            "month": "2026-05",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 29.8,
+            "loans": 1
+          },
+          {
+            "month": "2026-06",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 37.4,
+            "loans": 3
+          },
+          {
+            "month": "2026-07",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 46.6,
+            "loans": 3
+          }
+        ],
+        "pearson": 0.059365075383233164,
+        "spearman": 0.04205190980690125,
+        "regression": {
+          "slope": 0.004933883850510911,
+          "intercept": 4.417674724032058,
+          "r_squared": 0.00352421217525678,
+          "change_per_50mm": 0.24669419252554553,
+          "endpoints": [
+            {
+              "rainfall_mm": 12.4,
+              "loans": 4.478854883778394
+            },
+            {
+              "rainfall_mm": 189.6,
+              "loans": 5.353139102088927
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": null,
+        "status": "descriptive",
+        "insight": "Rainfall shows a very weak positive linear association with borrowing (r = 0.06)."
+      }
+    },
+    "2021": {
+      "All platforms": {
+        "n": 0,
+        "total_loans": 0,
+        "first_month": null,
+        "last_month": null,
+        "points": [],
+        "pearson": null,
+        "spearman": null,
+        "regression": null,
+        "show_correlation": false,
+        "show_line": false,
+        "warning": null,
+        "status": "empty",
+        "insight": "No comparable months are available for this selection."
+      },
+      "Libby": {
+        "n": 0,
+        "total_loans": 0,
+        "first_month": null,
+        "last_month": null,
+        "points": [],
+        "pearson": null,
+        "spearman": null,
+        "regression": null,
+        "show_correlation": false,
+        "show_line": false,
+        "warning": null,
+        "status": "empty",
+        "insight": "No comparable months are available for this selection."
+      },
+      "BorrowBox": {
+        "n": 0,
+        "total_loans": 0,
+        "first_month": null,
+        "last_month": null,
+        "points": [],
+        "pearson": null,
+        "spearman": null,
+        "regression": null,
+        "show_correlation": false,
+        "show_line": false,
+        "warning": null,
+        "status": "empty",
+        "insight": "No comparable months are available for this selection."
+      }
+    },
+    "2022": {
+      "All platforms": {
+        "n": 0,
+        "total_loans": 0,
+        "first_month": null,
+        "last_month": null,
+        "points": [],
+        "pearson": null,
+        "spearman": null,
+        "regression": null,
+        "show_correlation": false,
+        "show_line": false,
+        "warning": null,
+        "status": "empty",
+        "insight": "No comparable months are available for this selection."
+      },
+      "Libby": {
+        "n": 0,
+        "total_loans": 0,
+        "first_month": null,
+        "last_month": null,
+        "points": [],
+        "pearson": null,
+        "spearman": null,
+        "regression": null,
+        "show_correlation": false,
+        "show_line": false,
+        "warning": null,
+        "status": "empty",
+        "insight": "No comparable months are available for this selection."
+      },
+      "BorrowBox": {
+        "n": 0,
+        "total_loans": 0,
+        "first_month": null,
+        "last_month": null,
+        "points": [],
+        "pearson": null,
+        "spearman": null,
+        "regression": null,
+        "show_correlation": false,
+        "show_line": false,
+        "warning": null,
+        "status": "empty",
+        "insight": "No comparable months are available for this selection."
+      }
+    },
+    "2023": {
+      "All platforms": {
+        "n": 11,
+        "total_loans": 92,
+        "first_month": "2023-02",
+        "last_month": "2023-12",
+        "points": [
+          {
+            "month": "2023-02",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 24.0,
+            "loans": 13
+          },
+          {
+            "month": "2023-03",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 74.0,
+            "loans": 8
+          },
+          {
+            "month": "2023-04",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 49.2,
+            "loans": 4
+          },
+          {
+            "month": "2023-05",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 45.6,
+            "loans": 8
+          },
+          {
+            "month": "2023-06",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 56.4,
+            "loans": 11
+          },
+          {
+            "month": "2023-07",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 90.2,
+            "loans": 6
+          },
+          {
+            "month": "2023-08",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 48.4,
+            "loans": 3
+          },
+          {
+            "month": "2023-09",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 62.8,
+            "loans": 11
+          },
+          {
+            "month": "2023-10",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 158.8,
+            "loans": 12
+          },
+          {
+            "month": "2023-11",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 10
+          },
+          {
+            "month": "2023-12",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 189.6,
+            "loans": 6
+          }
+        ],
+        "pearson": -0.014234736889419172,
+        "spearman": -0.013730300661787818,
+        "regression": {
+          "slope": -0.0009347318851371924,
+          "intercept": 8.439434621958398,
+          "r_squared": 0.00020262773431090064,
+          "change_per_50mm": -0.04673659425685962,
+          "endpoints": [
+            {
+              "rainfall_mm": 24.0,
+              "loans": 8.417001056715105
+            },
+            {
+              "rainfall_mm": 189.6,
+              "loans": 8.262209456536386
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": "Interpret cautiously: only 11 comparable months.",
+        "status": "small_sample",
+        "insight": "Rainfall shows a very weak negative linear association with borrowing (r = -0.01)."
+      },
+      "Libby": {
+        "n": 11,
+        "total_loans": 14,
+        "first_month": "2023-02",
+        "last_month": "2023-12",
+        "points": [
+          {
+            "month": "2023-02",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 24.0,
+            "loans": 0
+          },
+          {
+            "month": "2023-03",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 74.0,
+            "loans": 2
+          },
+          {
+            "month": "2023-04",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 49.2,
+            "loans": 0
+          },
+          {
+            "month": "2023-05",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 45.6,
+            "loans": 0
+          },
+          {
+            "month": "2023-06",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 56.4,
+            "loans": 1
+          },
+          {
+            "month": "2023-07",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 90.2,
+            "loans": 0
+          },
+          {
+            "month": "2023-08",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 48.4,
+            "loans": 0
+          },
+          {
+            "month": "2023-09",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 62.8,
+            "loans": 0
+          },
+          {
+            "month": "2023-10",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 158.8,
+            "loans": 3
+          },
+          {
+            "month": "2023-11",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 7
+          },
+          {
+            "month": "2023-12",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 189.6,
+            "loans": 1
+          }
+        ],
+        "pearson": 0.3548641542144939,
+        "spearman": 0.695837425926601,
+        "regression": {
+          "slope": 0.015061381672730367,
+          "intercept": 0.051386140720410145,
+          "r_squared": 0.1259285679463682,
+          "change_per_50mm": 0.7530690836365184,
+          "endpoints": [
+            {
+              "rainfall_mm": 24.0,
+              "loans": 0.4128593008659389
+            },
+            {
+              "rainfall_mm": 189.6,
+              "loans": 2.9070241058700876
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": "Interpret cautiously: only 11 comparable months.",
+        "status": "small_sample",
+        "insight": "Rainfall shows a weak positive linear association with borrowing (r = 0.35)."
+      },
+      "BorrowBox": {
+        "n": 11,
+        "total_loans": 78,
+        "first_month": "2023-02",
+        "last_month": "2023-12",
+        "points": [
+          {
+            "month": "2023-02",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 24.0,
+            "loans": 13
+          },
+          {
+            "month": "2023-03",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 74.0,
+            "loans": 6
+          },
+          {
+            "month": "2023-04",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 49.2,
+            "loans": 4
+          },
+          {
+            "month": "2023-05",
+            "year": 2023,
+            "season": "Spring",
+            "rainfall_mm": 45.6,
+            "loans": 8
+          },
+          {
+            "month": "2023-06",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 56.4,
+            "loans": 10
+          },
+          {
+            "month": "2023-07",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 90.2,
+            "loans": 6
+          },
+          {
+            "month": "2023-08",
+            "year": 2023,
+            "season": "Summer",
+            "rainfall_mm": 48.4,
+            "loans": 3
+          },
+          {
+            "month": "2023-09",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 62.8,
+            "loans": 11
+          },
+          {
+            "month": "2023-10",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 158.8,
+            "loans": 9
+          },
+          {
+            "month": "2023-11",
+            "year": 2023,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 3
+          },
+          {
+            "month": "2023-12",
+            "year": 2023,
+            "season": "Winter",
+            "rainfall_mm": 189.6,
+            "loans": 5
+          }
+        ],
+        "pearson": -0.241036523547802,
+        "spearman": -0.26940920133656165,
+        "regression": {
+          "slope": -0.015996113557867564,
+          "intercept": 8.388048481237988,
+          "r_squared": 0.05809860568401015,
+          "change_per_50mm": -0.7998056778933782,
+          "endpoints": [
+            {
+              "rainfall_mm": 24.0,
+              "loans": 8.004141755849165
+            },
+            {
+              "rainfall_mm": 189.6,
+              "loans": 5.355185350666297
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": "Interpret cautiously: only 11 comparable months.",
+        "status": "small_sample",
+        "insight": "Rainfall shows a weak negative linear association with borrowing (r = -0.24)."
+      }
+    },
+    "2024": {
+      "All platforms": {
+        "n": 12,
+        "total_loans": 108,
+        "first_month": "2024-01",
+        "last_month": "2024-12",
+        "points": [
+          {
+            "month": "2024-01",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 63.0,
+            "loans": 6
+          },
+          {
+            "month": "2024-02",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 66.6,
+            "loans": 9
+          },
+          {
+            "month": "2024-03",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 61.6,
+            "loans": 13
+          },
+          {
+            "month": "2024-04",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 96.0,
+            "loans": 8
+          },
+          {
+            "month": "2024-05",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 37.0,
+            "loans": 5
+          },
+          {
+            "month": "2024-06",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 41.0,
+            "loans": 10
+          },
+          {
+            "month": "2024-07",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 80.8,
+            "loans": 13
+          },
+          {
+            "month": "2024-08",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 76.0,
+            "loans": 9
+          },
+          {
+            "month": "2024-09",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 30.6,
+            "loans": 8
+          },
+          {
+            "month": "2024-10",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 90.2,
+            "loans": 10
+          },
+          {
+            "month": "2024-11",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 31.8,
+            "loans": 7
+          },
+          {
+            "month": "2024-12",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 86.8,
+            "loans": 10
+          }
+        ],
+        "pearson": 0.4111792435807156,
+        "spearman": 0.396490608168835,
+        "regression": {
+          "slope": 0.04285143027344939,
+          "intercept": 6.281076749149636,
+          "r_squared": 0.16906837035160938,
+          "change_per_50mm": 2.1425715136724697,
+          "endpoints": [
+            {
+              "rainfall_mm": 30.6,
+              "loans": 7.592330515517188
+            },
+            {
+              "rainfall_mm": 96.0,
+              "loans": 10.394814055400778
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": null,
+        "status": "descriptive",
+        "insight": "Rainfall shows a moderate positive linear association with borrowing (r = 0.41)."
+      },
+      "Libby": {
+        "n": 12,
+        "total_loans": 50,
+        "first_month": "2024-01",
+        "last_month": "2024-12",
+        "points": [
+          {
+            "month": "2024-01",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 63.0,
+            "loans": 3
+          },
+          {
+            "month": "2024-02",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 66.6,
+            "loans": 5
+          },
+          {
+            "month": "2024-03",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 61.6,
+            "loans": 3
+          },
+          {
+            "month": "2024-04",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 96.0,
+            "loans": 6
+          },
+          {
+            "month": "2024-05",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 37.0,
+            "loans": 3
+          },
+          {
+            "month": "2024-06",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 41.0,
+            "loans": 9
+          },
+          {
+            "month": "2024-07",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 80.8,
+            "loans": 5
+          },
+          {
+            "month": "2024-08",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 76.0,
+            "loans": 6
+          },
+          {
+            "month": "2024-09",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 30.6,
+            "loans": 2
+          },
+          {
+            "month": "2024-10",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 90.2,
+            "loans": 6
+          },
+          {
+            "month": "2024-11",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 31.8,
+            "loans": 1
+          },
+          {
+            "month": "2024-12",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 86.8,
+            "loans": 1
+          }
+        ],
+        "pearson": 0.27539970951336,
+        "spearman": 0.44135101283428246,
+        "regression": {
+          "slope": 0.028189132126888946,
+          "intercept": 2.3780662332155638,
+          "r_squared": 0.0758450000000429,
+          "change_per_50mm": 1.4094566063444474,
+          "endpoints": [
+            {
+              "rainfall_mm": 30.6,
+              "loans": 3.2406536762983658
+            },
+            {
+              "rainfall_mm": 96.0,
+              "loans": 5.084222917396902
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": null,
+        "status": "descriptive",
+        "insight": "Rainfall shows a weak positive linear association with borrowing (r = 0.28)."
+      },
+      "BorrowBox": {
+        "n": 12,
+        "total_loans": 58,
+        "first_month": "2024-01",
+        "last_month": "2024-12",
+        "points": [
+          {
+            "month": "2024-01",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 63.0,
+            "loans": 3
+          },
+          {
+            "month": "2024-02",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 66.6,
+            "loans": 4
+          },
+          {
+            "month": "2024-03",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 61.6,
+            "loans": 10
+          },
+          {
+            "month": "2024-04",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 96.0,
+            "loans": 2
+          },
+          {
+            "month": "2024-05",
+            "year": 2024,
+            "season": "Spring",
+            "rainfall_mm": 37.0,
+            "loans": 2
+          },
+          {
+            "month": "2024-06",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 41.0,
+            "loans": 1
+          },
+          {
+            "month": "2024-07",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 80.8,
+            "loans": 8
+          },
+          {
+            "month": "2024-08",
+            "year": 2024,
+            "season": "Summer",
+            "rainfall_mm": 76.0,
+            "loans": 3
+          },
+          {
+            "month": "2024-09",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 30.6,
+            "loans": 6
+          },
+          {
+            "month": "2024-10",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 90.2,
+            "loans": 4
+          },
+          {
+            "month": "2024-11",
+            "year": 2024,
+            "season": "Autumn",
+            "rainfall_mm": 31.8,
+            "loans": 6
+          },
+          {
+            "month": "2024-12",
+            "year": 2024,
+            "season": "Winter",
+            "rainfall_mm": 86.8,
+            "loans": 9
+          }
+        ],
+        "pearson": 0.11685829732446705,
+        "spearman": -3.909332941831592e-18,
+        "regression": {
+          "slope": 0.014662298146560445,
+          "intercept": 3.903010515934073,
+          "r_squared": 0.013655861653573464,
+          "change_per_50mm": 0.7331149073280222,
+          "endpoints": [
+            {
+              "rainfall_mm": 30.6,
+              "loans": 4.351676839218823
+            },
+            {
+              "rainfall_mm": 96.0,
+              "loans": 5.3105911380038755
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": null,
+        "status": "descriptive",
+        "insight": "Rainfall shows a very weak positive linear association with borrowing (r = 0.12)."
+      }
+    },
+    "2025": {
+      "All platforms": {
+        "n": 12,
+        "total_loans": 58,
+        "first_month": "2025-01",
+        "last_month": "2025-12",
+        "points": [
+          {
+            "month": "2025-01",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 57.8,
+            "loans": 8
+          },
+          {
+            "month": "2025-02",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 39.8,
+            "loans": 5
+          },
+          {
+            "month": "2025-03",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 38.4,
+            "loans": 3
+          },
+          {
+            "month": "2025-04",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 12.4,
+            "loans": 4
+          },
+          {
+            "month": "2025-05",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 36.0,
+            "loans": 4
+          },
+          {
+            "month": "2025-06",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 62.0,
+            "loans": 3
+          },
+          {
+            "month": "2025-07",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 73.4,
+            "loans": 5
+          },
+          {
+            "month": "2025-08",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 31.6,
+            "loans": 2
+          },
+          {
+            "month": "2025-09",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 68.8,
+            "loans": 11
+          },
+          {
+            "month": "2025-10",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 2
+          },
+          {
+            "month": "2025-11",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 108.0,
+            "loans": 5
+          },
+          {
+            "month": "2025-12",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 51.0,
+            "loans": 6
+          }
+        ],
+        "pearson": 0.16369611398165299,
+        "spearman": 0.2655071036844877,
+        "regression": {
+          "slope": 0.01563772991530354,
+          "intercept": 3.957359829244413,
+          "r_squared": 0.026796417732694255,
+          "change_per_50mm": 0.781886495765177,
+          "endpoints": [
+            {
+              "rainfall_mm": 12.4,
+              "loans": 4.151267680194177
+            },
+            {
+              "rainfall_mm": 108.0,
+              "loans": 5.646234660097195
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": null,
+        "status": "descriptive",
+        "insight": "Rainfall shows a very weak positive linear association with borrowing (r = 0.16)."
+      },
+      "Libby": {
+        "n": 12,
+        "total_loans": 19,
+        "first_month": "2025-01",
+        "last_month": "2025-12",
+        "points": [
+          {
+            "month": "2025-01",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 57.8,
+            "loans": 1
+          },
+          {
+            "month": "2025-02",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 39.8,
+            "loans": 0
+          },
+          {
+            "month": "2025-03",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 38.4,
+            "loans": 0
+          },
+          {
+            "month": "2025-04",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 12.4,
+            "loans": 0
+          },
+          {
+            "month": "2025-05",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 36.0,
+            "loans": 0
+          },
+          {
+            "month": "2025-06",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 62.0,
+            "loans": 0
+          },
+          {
+            "month": "2025-07",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 73.4,
+            "loans": 5
+          },
+          {
+            "month": "2025-08",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 31.6,
+            "loans": 0
+          },
+          {
+            "month": "2025-09",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 68.8,
+            "loans": 7
+          },
+          {
+            "month": "2025-10",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 0
+          },
+          {
+            "month": "2025-11",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 108.0,
+            "loans": 4
+          },
+          {
+            "month": "2025-12",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 51.0,
+            "loans": 2
+          }
+        ],
+        "pearson": 0.5195242337236107,
+        "spearman": 0.6004457652918007,
+        "regression": {
+          "slope": 0.046589038227993734,
+          "intercept": -1.0264292914047826,
+          "r_squared": 0.26990542942610496,
+          "change_per_50mm": 2.3294519113996865,
+          "endpoints": [
+            {
+              "rainfall_mm": 12.4,
+              "loans": -0.44872521737766025
+            },
+            {
+              "rainfall_mm": 108.0,
+              "loans": 4.005186837218541
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": null,
+        "status": "descriptive",
+        "insight": "Rainfall shows a moderate positive linear association with borrowing (r = 0.52)."
+      },
+      "BorrowBox": {
+        "n": 12,
+        "total_loans": 39,
+        "first_month": "2025-01",
+        "last_month": "2025-12",
+        "points": [
+          {
+            "month": "2025-01",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 57.8,
+            "loans": 7
+          },
+          {
+            "month": "2025-02",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 39.8,
+            "loans": 5
+          },
+          {
+            "month": "2025-03",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 38.4,
+            "loans": 3
+          },
+          {
+            "month": "2025-04",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 12.4,
+            "loans": 4
+          },
+          {
+            "month": "2025-05",
+            "year": 2025,
+            "season": "Spring",
+            "rainfall_mm": 36.0,
+            "loans": 4
+          },
+          {
+            "month": "2025-06",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 62.0,
+            "loans": 3
+          },
+          {
+            "month": "2025-07",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 73.4,
+            "loans": 0
+          },
+          {
+            "month": "2025-08",
+            "year": 2025,
+            "season": "Summer",
+            "rainfall_mm": 31.6,
+            "loans": 2
+          },
+          {
+            "month": "2025-09",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 68.8,
+            "loans": 4
+          },
+          {
+            "month": "2025-10",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 93.0,
+            "loans": 2
+          },
+          {
+            "month": "2025-11",
+            "year": 2025,
+            "season": "Autumn",
+            "rainfall_mm": 108.0,
+            "loans": 1
+          },
+          {
+            "month": "2025-12",
+            "year": 2025,
+            "season": "Winter",
+            "rainfall_mm": 51.0,
+            "loans": 4
+          }
+        ],
+        "pearson": -0.44963847153354586,
+        "spearman": -0.4358143566219486,
+        "regression": {
+          "slope": -0.03095130831269019,
+          "intercept": 4.983789120649195,
+          "r_squared": 0.2021747550830233,
+          "change_per_50mm": -1.5475654156345096,
+          "endpoints": [
+            {
+              "rainfall_mm": 12.4,
+              "loans": 4.599992897571837
+            },
+            {
+              "rainfall_mm": 108.0,
+              "loans": 1.641047822878655
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": null,
+        "status": "descriptive",
+        "insight": "Rainfall shows a moderate negative linear association with borrowing (r = -0.45)."
+      }
+    },
+    "2026": {
+      "All platforms": {
+        "n": 7,
+        "total_loans": 33,
+        "first_month": "2026-01",
+        "last_month": "2026-07",
+        "points": [
+          {
+            "month": "2026-01",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 124.4,
+            "loans": 5
+          },
+          {
+            "month": "2026-02",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 83.2,
+            "loans": 5
+          },
+          {
+            "month": "2026-03",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 24.4,
+            "loans": 6
+          },
+          {
+            "month": "2026-04",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 56.2,
+            "loans": 7
+          },
+          {
+            "month": "2026-05",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 29.8,
+            "loans": 3
+          },
+          {
+            "month": "2026-06",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 37.4,
+            "loans": 4
+          },
+          {
+            "month": "2026-07",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 46.6,
+            "loans": 3
+          }
+        ],
+        "pearson": 0.19335180859165937,
+        "spearman": 0.20003306604965965,
+        "regression": {
+          "slope": 0.008168718403655453,
+          "intercept": 4.245167885961501,
+          "r_squared": 0.03738492188566589,
+          "change_per_50mm": 0.40843592018277264,
+          "endpoints": [
+            {
+              "rainfall_mm": 24.4,
+              "loans": 4.444484615010694
+            },
+            {
+              "rainfall_mm": 124.4,
+              "loans": 5.261356455376239
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": "Interpret cautiously: only 7 comparable months.",
+        "status": "small_sample",
+        "insight": "Rainfall shows a very weak positive linear association with borrowing (r = 0.19)."
+      },
+      "Libby": {
+        "n": 7,
+        "total_loans": 9,
+        "first_month": "2026-01",
+        "last_month": "2026-07",
+        "points": [
+          {
+            "month": "2026-01",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 124.4,
+            "loans": 0
+          },
+          {
+            "month": "2026-02",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 83.2,
+            "loans": 1
+          },
+          {
+            "month": "2026-03",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 24.4,
+            "loans": 2
+          },
+          {
+            "month": "2026-04",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 56.2,
+            "loans": 3
+          },
+          {
+            "month": "2026-05",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 29.8,
+            "loans": 2
+          },
+          {
+            "month": "2026-06",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 37.4,
+            "loans": 1
+          },
+          {
+            "month": "2026-07",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 46.6,
+            "loans": 0
+          }
+        ],
+        "pearson": -0.5044551128016748,
+        "spearman": -0.45888943638397023,
+        "regression": {
+          "slope": -0.01585133919891114,
+          "intercept": 2.1960340511374685,
+          "r_squared": 0.2544749608317505,
+          "change_per_50mm": -0.792566959945557,
+          "endpoints": [
+            {
+              "rainfall_mm": 24.4,
+              "loans": 1.8092613746840367
+            },
+            {
+              "rainfall_mm": 124.4,
+              "loans": 0.22412745479292262
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": "Interpret cautiously: only 7 comparable months.",
+        "status": "small_sample",
+        "insight": "Rainfall shows a moderate negative linear association with borrowing (r = -0.50)."
+      },
+      "BorrowBox": {
+        "n": 7,
+        "total_loans": 24,
+        "first_month": "2026-01",
+        "last_month": "2026-07",
+        "points": [
+          {
+            "month": "2026-01",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 124.4,
+            "loans": 5
+          },
+          {
+            "month": "2026-02",
+            "year": 2026,
+            "season": "Winter",
+            "rainfall_mm": 83.2,
+            "loans": 4
+          },
+          {
+            "month": "2026-03",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 24.4,
+            "loans": 4
+          },
+          {
+            "month": "2026-04",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 56.2,
+            "loans": 4
+          },
+          {
+            "month": "2026-05",
+            "year": 2026,
+            "season": "Spring",
+            "rainfall_mm": 29.8,
+            "loans": 1
+          },
+          {
+            "month": "2026-06",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 37.4,
+            "loans": 3
+          },
+          {
+            "month": "2026-07",
+            "year": 2026,
+            "season": "Summer",
+            "rainfall_mm": 46.6,
+            "loans": 3
+          }
+        ],
+        "pearson": 0.668463700312875,
+        "spearman": 0.6174969805662237,
+        "regression": {
+          "slope": 0.024020057602566595,
+          "intercept": 2.0491338348240324,
+          "r_squared": 0.4468437186359815,
+          "change_per_50mm": 1.2010028801283297,
+          "endpoints": [
+            {
+              "rainfall_mm": 24.4,
+              "loans": 2.635223240326657
+            },
+            {
+              "rainfall_mm": 124.4,
+              "loans": 5.0372290005833165
+            }
+          ]
+        },
+        "show_correlation": true,
+        "show_line": true,
+        "warning": "Interpret cautiously: only 7 comparable months.",
+        "status": "small_sample",
+        "insight": "Rainfall shows a strong positive linear association with borrowing (r = 0.67)."
+      }
+    }
+  }
+}

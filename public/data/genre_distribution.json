@@ -1,0 +1,1387 @@
+{
+  "schema_version": 1,
+  "counting_method": "fractional",
+  "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "platforms": [
+    "All",
+    "Libby",
+    "BorrowBox"
+  ],
+  "by_year": {
+    "All": {
+      "All": {
+        "name": "Audiobook loans",
+        "value": 466,
+        "children": [
+          {
+            "name": "Fiction",
+            "value": 404.0,
+            "children": [
+              {
+                "name": "Crime, Mystery & Thriller",
+                "value": 153.58333333333334
+              },
+              {
+                "name": "Literary & Contemporary Fiction",
+                "value": 80.5
+              },
+              {
+                "name": "Romance",
+                "value": 48.166666666666664
+              },
+              {
+                "name": "Fantasy & Science Fiction",
+                "value": 29.5
+              },
+              {
+                "name": "Humour & Comedy",
+                "value": 28.416666666666668
+              },
+              {
+                "name": "Classics",
+                "value": 23.166666666666668
+              },
+              {
+                "name": "Other Fiction",
+                "value": 20.083333333333332
+              },
+              {
+                "name": "Historical Fiction",
+                "value": 19.083333333333332
+              },
+              {
+                "name": "Horror",
+                "value": 1.5
+              }
+            ]
+          },
+          {
+            "name": "Non-fiction",
+            "value": 62.0,
+            "children": [
+              {
+                "name": "Lifestyle, Arts & Culture",
+                "value": 14.5
+              },
+              {
+                "name": "Health & Wellbeing",
+                "value": 11.0
+              },
+              {
+                "name": "Psychology & Self-development",
+                "value": 11.0
+              },
+              {
+                "name": "Biography & Memoirs",
+                "value": 10.166666666666666
+              },
+              {
+                "name": "Business & Finance",
+                "value": 4.833333333333333
+              },
+              {
+                "name": "History, Society & Politics",
+                "value": 3.333333333333333
+              },
+              {
+                "name": "Religion & Spirituality",
+                "value": 3.1666666666666665
+              },
+              {
+                "name": "Science & Nature",
+                "value": 2.3333333333333335
+              },
+              {
+                "name": "Other Non-fiction",
+                "value": 1.6666666666666665
+              }
+            ]
+          }
+        ]
+      },
+      "Libby": {
+        "name": "Audiobook loans",
+        "value": 256,
+        "children": [
+          {
+            "name": "Fiction",
+            "value": 222.0,
+            "children": [
+              {
+                "name": "Crime, Mystery & Thriller",
+                "value": 75.0
+              },
+              {
+                "name": "Literary & Contemporary Fiction",
+                "value": 45.5
+              },
+              {
+                "name": "Romance",
+                "value": 34.0
+              },
+              {
+                "name": "Fantasy & Science Fiction",
+                "value": 16.666666666666668
+              },
+              {
+                "name": "Humour & Comedy",
+                "value": 15.166666666666666
+              },
+              {
+                "name": "Classics",
+                "value": 13.333333333333332
+              },
+              {
+                "name": "Historical Fiction",
+                "value": 12.333333333333334
+              },
+              {
+                "name": "Other Fiction",
+                "value": 9.5
+              },
+              {
+                "name": "Horror",
+                "value": 0.5
+              }
+            ]
+          },
+          {
+            "name": "Non-fiction",
+            "value": 34.0,
+            "children": [
+              {
+                "name": "Lifestyle, Arts & Culture",
+                "value": 9.333333333333334
+              },
+              {
+                "name": "Psychology & Self-development",
+                "value": 9.333333333333334
+              },
+              {
+                "name": "Biography & Memoirs",
+                "value": 6.166666666666666
+              },
+              {
+                "name": "Health & Wellbeing",
+                "value": 2.8333333333333335
+              },
+              {
+                "name": "History, Society & Politics",
+                "value": 2.0
+              },
+              {
+                "name": "Science & Nature",
+                "value": 2.0
+              },
+              {
+                "name": "Religion & Spirituality",
+                "value": 1.5
+              },
+              {
+                "name": "Other Non-fiction",
+                "value": 0.8333333333333333
+              }
+            ]
+          }
+        ]
+      },
+      "BorrowBox": {
+        "name": "Audiobook loans",
+        "value": 210,
+        "children": [
+          {
+            "name": "Fiction",
+            "value": 182.0,
+            "children": [
+              {
+                "name": "Crime, Mystery & Thriller",
+                "value": 78.58333333333333
+              },
+              {
+                "name": "Literary & Contemporary Fiction",
+                "value": 35.0
+              },
+              {
+                "name": "Romance",
+                "value": 14.166666666666666
+              },
+              {
+                "name": "Humour & Comedy",
+                "value": 13.25
+              },
+              {
+                "name": "Fantasy & Science Fiction",
+                "value": 12.833333333333334
+              },
+              {
+                "name": "Other Fiction",
+                "value": 10.583333333333334
+              },
+              {
+                "name": "Classics",
+                "value": 9.833333333333334
+              },
+              {
+                "name": "Historical Fiction",
+                "value": 6.75
+              },
+              {
+                "name": "Horror",
+                "value": 1.0
+              }
+            ]
+          },
+          {
+            "name": "Non-fiction",
+            "value": 27.999999999999996,
+            "children": [
+              {
+                "name": "Health & Wellbeing",
+                "value": 8.166666666666666
+              },
+              {
+                "name": "Lifestyle, Arts & Culture",
+                "value": 5.166666666666666
+              },
+              {
+                "name": "Business & Finance",
+                "value": 4.833333333333333
+              },
+              {
+                "name": "Biography & Memoirs",
+                "value": 4.0
+              },
+              {
+                "name": "Psychology & Self-development",
+                "value": 1.6666666666666665
+              },
+              {
+                "name": "Religion & Spirituality",
+                "value": 1.6666666666666665
+              },
+              {
+                "name": "History, Society & Politics",
+                "value": 1.3333333333333333
+              },
+              {
+                "name": "Other Non-fiction",
+                "value": 0.8333333333333333
+              },
+              {
+                "name": "Science & Nature",
+                "value": 0.3333333333333333
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "2021": {
+      "All": {
+        "name": "Audiobook loans",
+        "value": 9,
+        "children": [
+          {
+            "name": "Fiction",
+            "value": 9.0,
+            "children": [
+              {
+                "name": "Crime, Mystery & Thriller",
+                "value": 3.0
+              },
+              {
+                "name": "Classics",
+                "value": 1.0
+              },
+              {
+                "name": "Fantasy & Science Fiction",
+                "value": 1.0
+              },
+              {
+                "name": "Historical Fiction",
+                "value": 1.0
+              },
+              {
+                "name": "Humour & Comedy",
+                "value": 1.0
+              },
+              {
+                "name": "Romance",
+                "value": 1.0
+              },
+              {
+                "name": "Literary & Contemporary Fiction",
+                "value": 0.5
+              },
+              {
+                "name": "Other Fiction",
+                "value": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      "Libby": {
+        "name": "Audiobook loans",
+        "value": 9,
+        "children": [
+          {
+            "name": "Fiction",
+            "value": 9.0,
+            "children": [
+              {
+                "name": "Crime, Mystery & Thriller",
+                "value": 3.0
+              },
+              {
+                "name": "Classics",
+                "value": 1.0
+              },
+              {
+                "name": "Fantasy & Science Fiction",
+                "value": 1.0
+              },
+              {
+                "name": "Historical Fiction",
+                "value": 1.0
+              },
+              {
+                "name": "Humour & Comedy",
+                "value": 1.0
+              },
+              {
+                "name": "Romance",
+                "value": 1.0
+              },
+              {
+                "name": "Literary & Contemporary Fiction",
+                "value": 0.5
+              },
+              {
+                "name": "Other Fiction",
+                "value": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      "BorrowBox": {
+        "name": "Audiobook loans",
+        "value": 0,
+        "children": []
+      }
+    },
+    "2022": {
+      "All": {
+        "name": "Audiobook loans",
+        "value": 143,
+        "children": [
+          {
+            "name": "Fiction",
+            "value": 120.0,
+            "children": [
+              {
+                "name": "Crime, Mystery & Thriller",
+                "value": 37.5
+              },
+              {
+                "name": "Literary & Contemporary Fiction",
+                "value": 27.5
+              },
+              {
+                "name": "Romance",
+                "value": 19.833333333333332
+              },
+              {
+                "name": "Humour & Comedy",
+                "value": 9.0
+              },
+              {
+                "name": "Fantasy & Science Fiction",
+                "value": 8.166666666666666
+              },
+              {
+                "name": "Classics",
+                "value": 7.5
+              },
+              {
+                "name": "Other Fiction",
+                "value": 6.5
+              },
+              {
+                "name": "Historical Fiction",
+                "value": 4.0
+              }
+            ]
+          },
+          {
+            "name": "Non-fiction",
+            "value": 23.0,
+            "children": [
+              {
+                "name": "Psychology & Self-development",
+                "value": 7.833333333333333
+              },
+              {
+                "name": "Lifestyle, Arts & Culture",
+                "value": 5.5
+              },
+              {
+                "name": "Health & Wellbeing",
+                "value": 2.8333333333333335
+              },
+              {
+                "name": "Biography & Memoirs",
+                "value": 2.833333333333333
+              },
+              {
+                "name": "Religion & Spirituality",
+                "value": 1.5
+              },
+              {
+                "name": "History, Society & Politics",
+                "value": 1.0
+              },
+              {
+                "name": "Science & Nature",
+                "value": 1.0
+              },
+              {
+                "name": "Other Non-fiction",
+                "value": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      "Libby": {
+        "name": "Audiobook loans",
+        "value": 143,
+        "children": [
+          {
+            "name": "Fiction",
+            "value": 120.0,
+            "children": [
+              {
+                "name": "Crime, Mystery & Thriller",
+                "value": 37.5
+              },
+              {
+                "name": "Literary & Contemporary Fiction",
+                "value": 27.5
+              },
+              {
+                "name": "Romance",
+                "value": 19.833333333333332
+              },
+              {
+                "name": "Humour & Comedy",
+                "value": 9.0
+              },
+              {
+                "name": "Fantasy & Science Fiction",
+                "value": 8.166666666666666
+              },
+              {
+                "name": "Classics",
+                "value": 7.5
+              },
+              {
+                "name": "Other Fiction",
+                "value": 6.5
+              },
+              {
+                "name": "Historical Fiction",
+                "value": 4.0
+              }
+            ]
+          },
+          {
+            "name": "Non-fiction",
+            "value": 23.0,
+            "children": [
+              {
+                "name": "Psychology & Self-development",
+                "value": 7.833333333333333
+              },
+              {
+                "name": "Lifestyle, Arts & Culture",
+                "value": 5.5
+              },
+              {
+                "name": "Health & Wellbeing",
+                "value": 2.8333333333333335
+              },
+              {
+                "name": "Biography & Memoirs",
+                "value": 2.833333333333333
+              },
+              {
+                "name": "Religion & Spirituality",
+                "value": 1.5
+              },
+              {
+                "name": "History, Society & Politics",
+                "value": 1.0
+              },
+              {
+                "name": "Science & Nature",
+                "value": 1.0
+              },
+              {
+                "name": "Other Non-fiction",
+                "value": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      "BorrowBox": {
+        "name": "Audiobook loans",
+        "value": 0,
+        "children": []
+      }
+    },
+    "2023": {
+      "All": {
+        "name": "Audiobook loans",
+        "value": 103,
+        "children": [
+          {
+            "name": "Fiction",
+            "value": 87.0,
+            "children": [
+              {
+                "name": "Crime, Mystery & Thriller",
+                "value": 35.833333333333336
+              },
+              {
+                "name": "Literary & Contemporary Fiction",
+                "value": 13.833333333333334
+              },
+              {
+                "name": "Romance",
+                "value": 12.833333333333334
+              },
+              {
+                "name": "Humour & Comedy",
+                "value": 8.5
+              },
+              {
+                "name": "Historical Fiction",
+                "value": 5.333333333333333
+              },
+              {
+                "name": "Fantasy & Science Fiction",
+                "value": 4.666666666666666
+              },
+              {
+                "name": "Other Fiction",
+                "value": 3.0
+              },
+              {
+                "name": "Classics",
+                "value": 2.5
+              },
+              {
+                "name": "Horror",
+                "value": 0.5
+              }
+            ]
+          },
+          {
+            "name": "Non-fiction",
+            "value": 15.999999999999998,
+            "children": [
+              {
+                "name": "Lifestyle, Arts & Culture",
+                "value": 4.666666666666666
+              },
+              {
+                "name": "Business & Finance",
+                "value": 3.333333333333333
+              },
+              {
+                "name": "Health & Wellbeing",
+                "value": 3.1666666666666665
+              },
+              {
+                "name": "Biography & Memoirs",
+                "value": 2.0
+              },
+              {
+                "name": "History, Society & Politics",
+                "value": 0.8333333333333333
+              },
+              {
+                "name": "Psychology & Self-development",
+                "value": 0.6666666666666666
+              },
+              {
+                "name": "Religion & Spirituality",
+                "value": 0.6666666666666666
+              },
+              {
+                "name": "Other Non-fiction",
+                "value": 0.3333333333333333
+              },
+              {
+                "name": "Science & Nature",
+                "value": 0.3333333333333333
+              }
+            ]
+          }
+        ]
+      },
+      "Libby": {
+        "name": "Audiobook loans",
+        "value": 24,
+        "children": [
+          {
+            "name": "Fiction",
+            "value": 22.0,
+            "children": [
+              {
+                "name": "Crime, Mystery & Thriller",
+                "value": 5.833333333333333
+              },
+              {
+                "name": "Romance",
+                "value": 5.833333333333333
+              },
+              {
+                "name": "Literary & Contemporary Fiction",
+                "value": 3.5
+              },
+              {
+                "name": "Historical Fiction",
+                "value": 3.0
+              },
+              {
+                "name": "Classics",
+                "value": 1.0
+              },
+              {
+                "name": "Fantasy & Science Fiction",
+                "value": 1.0
+              },
+              {
+                "name": "Other Fiction",
+                "value": 1.0
+              },
+              {
+                "name": "Humour & Comedy",
+                "value": 0.8333333333333333
+              }
+            ]
+          },
+          {
+            "name": "Non-fiction",
+            "value": 2.0,
+            "children": [
+              {
+                "name": "Lifestyle, Arts & Culture",
+                "value": 1.0
+              },
+              {
+                "name": "Biography & Memoirs",
+                "value": 0.5
+              },
+              {
+                "name": "History, Society & Politics",
+                "value": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      "BorrowBox": {
+        "name": "Audiobook loans",
+        "value": 79,
+        "children": [
+          {
+            "name": "Fiction",
+            "value": 65.0,
+            "children": [
+              {
+                "name": "Crime, Mystery & Thriller",
+                "value": 30.0
+              },
+              {
+                "name": "Literary & Contemporary Fiction",
+                "value": 10.333333333333334
+              },
+              {
+                "name": "Humour & Comedy",
+                "value": 7.666666666666666
+              },
+              {
+                "name": "Romance",
+                "value": 7.0
+              },
+              {
+                "name": "Fantasy & Science Fiction",
+                "value": 3.6666666666666665
+              },
+              {
+                "name": "Historical Fiction",
+                "value": 2.333333333333333
+              },
+              {
+                "name": "Other Fiction",
+                "value": 2.0
+              },
+              {
+                "name": "Classics",
+                "value": 1.5
+              },
+              {
+                "name": "Horror",
+                "value": 0.5
+              }
+            ]
+          },
+          {
+            "name": "Non-fiction",
+            "value": 14.0,
+            "children": [
+              {
+                "name": "Lifestyle, Arts & Culture",
+                "value": 3.6666666666666665
+              },
+              {
+                "name": "Business & Finance",
+                "value": 3.333333333333333
+              },
+              {
+                "name": "Health & Wellbeing",
+                "value": 3.1666666666666665
+              },
+              {
+                "name": "Biography & Memoirs",
+                "value": 1.5
+              },
+              {
+                "name": "Psychology & Self-development",
+                "value": 0.6666666666666666
+              },
+              {
+                "name": "Religion & Spirituality",
+                "value": 0.6666666666666666
+              },
+              {
+                "name": "History, Society & Politics",
+                "value": 0.3333333333333333
+              },
+              {
+                "name": "Other Non-fiction",
+                "value": 0.3333333333333333
+              },
+              {
+                "name": "Science & Nature",
+                "value": 0.3333333333333333
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "2024": {
+      "All": {
+        "name": "Audiobook loans",
+        "value": 108,
+        "children": [
+          {
+            "name": "Fiction",
+            "value": 91.0,
+            "children": [
+              {
+                "name": "Crime, Mystery & Thriller",
+                "value": 38.166666666666664
+              },
+              {
+                "name": "Literary & Contemporary Fiction",
+                "value": 17.083333333333332
+              },
+              {
+                "name": "Fantasy & Science Fiction",
+                "value": 9.0
+              },
+              {
+                "name": "Romance",
+                "value": 7.916666666666667
+              },
+              {
+                "name": "Classics",
+                "value": 6.333333333333333
+              },
+              {
+                "name": "Other Fiction",
+                "value": 4.583333333333333
+              },
+              {
+                "name": "Humour & Comedy",
+                "value": 3.833333333333333
+              },
+              {
+                "name": "Historical Fiction",
+                "value": 3.5833333333333335
+              },
+              {
+                "name": "Horror",
+                "value": 0.5
+              }
+            ]
+          },
+          {
+            "name": "Non-fiction",
+            "value": 17.0,
+            "children": [
+              {
+                "name": "Biography & Memoirs",
+                "value": 4.5
+              },
+              {
+                "name": "Health & Wellbeing",
+                "value": 4.0
+              },
+              {
+                "name": "Lifestyle, Arts & Culture",
+                "value": 2.5
+              },
+              {
+                "name": "Psychology & Self-development",
+                "value": 2.5
+              },
+              {
+                "name": "Business & Finance",
+                "value": 1.0
+              },
+              {
+                "name": "Religion & Spirituality",
+                "value": 1.0
+              },
+              {
+                "name": "Science & Nature",
+                "value": 1.0
+              },
+              {
+                "name": "Other Non-fiction",
+                "value": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      "Libby": {
+        "name": "Audiobook loans",
+        "value": 50,
+        "children": [
+          {
+            "name": "Fiction",
+            "value": 44.0,
+            "children": [
+              {
+                "name": "Crime, Mystery & Thriller",
+                "value": 17.333333333333332
+              },
+              {
+                "name": "Literary & Contemporary Fiction",
+                "value": 8.166666666666666
+              },
+              {
+                "name": "Romance",
+                "value": 5.333333333333333
+              },
+              {
+                "name": "Fantasy & Science Fiction",
+                "value": 4.0
+              },
+              {
+                "name": "Historical Fiction",
+                "value": 3.0
+              },
+              {
+                "name": "Classics",
+                "value": 2.333333333333333
+              },
+              {
+                "name": "Humour & Comedy",
+                "value": 2.333333333333333
+              },
+              {
+                "name": "Other Fiction",
+                "value": 1.0
+              },
+              {
+                "name": "Horror",
+                "value": 0.5
+              }
+            ]
+          },
+          {
+            "name": "Non-fiction",
+            "value": 6.0,
+            "children": [
+              {
+                "name": "Biography & Memoirs",
+                "value": 2.0
+              },
+              {
+                "name": "Lifestyle, Arts & Culture",
+                "value": 1.5
+              },
+              {
+                "name": "Psychology & Self-development",
+                "value": 1.5
+              },
+              {
+                "name": "Science & Nature",
+                "value": 1.0
+              }
+            ]
+          }
+        ]
+      },
+      "BorrowBox": {
+        "name": "Audiobook loans",
+        "value": 58,
+        "children": [
+          {
+            "name": "Fiction",
+            "value": 47.0,
+            "children": [
+              {
+                "name": "Crime, Mystery & Thriller",
+                "value": 20.833333333333332
+              },
+              {
+                "name": "Literary & Contemporary Fiction",
+                "value": 8.916666666666666
+              },
+              {
+                "name": "Fantasy & Science Fiction",
+                "value": 5.0
+              },
+              {
+                "name": "Classics",
+                "value": 4.0
+              },
+              {
+                "name": "Other Fiction",
+                "value": 3.5833333333333335
+              },
+              {
+                "name": "Romance",
+                "value": 2.5833333333333335
+              },
+              {
+                "name": "Humour & Comedy",
+                "value": 1.5
+              },
+              {
+                "name": "Historical Fiction",
+                "value": 0.5833333333333333
+              }
+            ]
+          },
+          {
+            "name": "Non-fiction",
+            "value": 11.0,
+            "children": [
+              {
+                "name": "Health & Wellbeing",
+                "value": 4.0
+              },
+              {
+                "name": "Biography & Memoirs",
+                "value": 2.5
+              },
+              {
+                "name": "Business & Finance",
+                "value": 1.0
+              },
+              {
+                "name": "Lifestyle, Arts & Culture",
+                "value": 1.0
+              },
+              {
+                "name": "Psychology & Self-development",
+                "value": 1.0
+              },
+              {
+                "name": "Religion & Spirituality",
+                "value": 1.0
+              },
+              {
+                "name": "Other Non-fiction",
+                "value": 0.5
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "2025": {
+      "All": {
+        "name": "Audiobook loans",
+        "value": 58,
+        "children": [
+          {
+            "name": "Fiction",
+            "value": 54.0,
+            "children": [
+              {
+                "name": "Crime, Mystery & Thriller",
+                "value": 22.583333333333332
+              },
+              {
+                "name": "Literary & Contemporary Fiction",
+                "value": 8.583333333333334
+              },
+              {
+                "name": "Humour & Comedy",
+                "value": 4.75
+              },
+              {
+                "name": "Classics",
+                "value": 4.333333333333333
+              },
+              {
+                "name": "Fantasy & Science Fiction",
+                "value": 3.6666666666666665
+              },
+              {
+                "name": "Other Fiction",
+                "value": 3.6666666666666665
+              },
+              {
+                "name": "Historical Fiction",
+                "value": 3.5
+              },
+              {
+                "name": "Romance",
+                "value": 2.9166666666666665
+              }
+            ]
+          },
+          {
+            "name": "Non-fiction",
+            "value": 4.0,
+            "children": [
+              {
+                "name": "History, Society & Politics",
+                "value": 1.5
+              },
+              {
+                "name": "Lifestyle, Arts & Culture",
+                "value": 1.3333333333333333
+              },
+              {
+                "name": "Biography & Memoirs",
+                "value": 0.8333333333333333
+              },
+              {
+                "name": "Other Non-fiction",
+                "value": 0.3333333333333333
+              }
+            ]
+          }
+        ]
+      },
+      "Libby": {
+        "name": "Audiobook loans",
+        "value": 19,
+        "children": [
+          {
+            "name": "Fiction",
+            "value": 16.0,
+            "children": [
+              {
+                "name": "Crime, Mystery & Thriller",
+                "value": 6.333333333333333
+              },
+              {
+                "name": "Literary & Contemporary Fiction",
+                "value": 2.8333333333333335
+              },
+              {
+                "name": "Humour & Comedy",
+                "value": 2.0
+              },
+              {
+                "name": "Classics",
+                "value": 1.5
+              },
+              {
+                "name": "Fantasy & Science Fiction",
+                "value": 1.5
+              },
+              {
+                "name": "Romance",
+                "value": 1.0
+              },
+              {
+                "name": "Other Fiction",
+                "value": 0.5
+              },
+              {
+                "name": "Historical Fiction",
+                "value": 0.3333333333333333
+              }
+            ]
+          },
+          {
+            "name": "Non-fiction",
+            "value": 3.0,
+            "children": [
+              {
+                "name": "Lifestyle, Arts & Culture",
+                "value": 1.3333333333333333
+              },
+              {
+                "name": "Biography & Memoirs",
+                "value": 0.8333333333333333
+              },
+              {
+                "name": "History, Society & Politics",
+                "value": 0.5
+              },
+              {
+                "name": "Other Non-fiction",
+                "value": 0.3333333333333333
+              }
+            ]
+          }
+        ]
+      },
+      "BorrowBox": {
+        "name": "Audiobook loans",
+        "value": 39,
+        "children": [
+          {
+            "name": "Fiction",
+            "value": 38.0,
+            "children": [
+              {
+                "name": "Crime, Mystery & Thriller",
+                "value": 16.25
+              },
+              {
+                "name": "Literary & Contemporary Fiction",
+                "value": 5.75
+              },
+              {
+                "name": "Historical Fiction",
+                "value": 3.1666666666666665
+              },
+              {
+                "name": "Other Fiction",
+                "value": 3.1666666666666665
+              },
+              {
+                "name": "Classics",
+                "value": 2.833333333333333
+              },
+              {
+                "name": "Humour & Comedy",
+                "value": 2.75
+              },
+              {
+                "name": "Fantasy & Science Fiction",
+                "value": 2.1666666666666665
+              },
+              {
+                "name": "Romance",
+                "value": 1.9166666666666665
+              }
+            ]
+          },
+          {
+            "name": "Non-fiction",
+            "value": 1.0,
+            "children": [
+              {
+                "name": "History, Society & Politics",
+                "value": 1.0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "2026": {
+      "All": {
+        "name": "Audiobook loans",
+        "value": 45,
+        "children": [
+          {
+            "name": "Fiction",
+            "value": 43.0,
+            "children": [
+              {
+                "name": "Crime, Mystery & Thriller",
+                "value": 16.5
+              },
+              {
+                "name": "Literary & Contemporary Fiction",
+                "value": 13.0
+              },
+              {
+                "name": "Romance",
+                "value": 3.6666666666666665
+              },
+              {
+                "name": "Fantasy & Science Fiction",
+                "value": 3.0
+              },
+              {
+                "name": "Other Fiction",
+                "value": 1.8333333333333333
+              },
+              {
+                "name": "Historical Fiction",
+                "value": 1.6666666666666665
+              },
+              {
+                "name": "Classics",
+                "value": 1.5
+              },
+              {
+                "name": "Humour & Comedy",
+                "value": 1.3333333333333333
+              },
+              {
+                "name": "Horror",
+                "value": 0.5
+              }
+            ]
+          },
+          {
+            "name": "Non-fiction",
+            "value": 2.0,
+            "children": [
+              {
+                "name": "Health & Wellbeing",
+                "value": 1.0
+              },
+              {
+                "name": "Business & Finance",
+                "value": 0.5
+              },
+              {
+                "name": "Lifestyle, Arts & Culture",
+                "value": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      "Libby": {
+        "name": "Audiobook loans",
+        "value": 11,
+        "children": [
+          {
+            "name": "Fiction",
+            "value": 11.0,
+            "children": [
+              {
+                "name": "Crime, Mystery & Thriller",
+                "value": 5.0
+              },
+              {
+                "name": "Literary & Contemporary Fiction",
+                "value": 3.0
+              },
+              {
+                "name": "Fantasy & Science Fiction",
+                "value": 1.0
+              },
+              {
+                "name": "Historical Fiction",
+                "value": 1.0
+              },
+              {
+                "name": "Romance",
+                "value": 1.0
+              }
+            ]
+          }
+        ]
+      },
+      "BorrowBox": {
+        "name": "Audiobook loans",
+        "value": 34,
+        "children": [
+          {
+            "name": "Fiction",
+            "value": 32.0,
+            "children": [
+              {
+                "name": "Crime, Mystery & Thriller",
+                "value": 11.5
+              },
+              {
+                "name": "Literary & Contemporary Fiction",
+                "value": 10.0
+              },
+              {
+                "name": "Romance",
+                "value": 2.6666666666666665
+              },
+              {
+                "name": "Fantasy & Science Fiction",
+                "value": 2.0
+              },
+              {
+                "name": "Other Fiction",
+                "value": 1.8333333333333333
+              },
+              {
+                "name": "Classics",
+                "value": 1.5
+              },
+              {
+                "name": "Humour & Comedy",
+                "value": 1.3333333333333333
+              },
+              {
+                "name": "Historical Fiction",
+                "value": 0.6666666666666666
+              },
+              {
+                "name": "Horror",
+                "value": 0.5
+              }
+            ]
+          },
+          {
+            "name": "Non-fiction",
+            "value": 2.0,
+            "children": [
+              {
+                "name": "Health & Wellbeing",
+                "value": 1.0
+              },
+              {
+                "name": "Business & Finance",
+                "value": 0.5
+              },
+              {
+                "name": "Lifestyle, Arts & Culture",
+                "value": 0.5
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

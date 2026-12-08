@@ -1,0 +1,3893 @@
+{
+  "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "platforms": [
+    "All platforms",
+    "Libby",
+    "BorrowBox"
+  ],
+  "rankings": {
+    "all": {
+      "All platforms": {
+        "total_loans": [
+          {
+            "author": "Alexander McCall Smith",
+            "total_loans": 23,
+            "unique_titles": 13,
+            "libby_loans": 5,
+            "borrowbox_loans": 18,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 11,
+            "shared_titles": 0
+          },
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 21,
+            "unique_titles": 20,
+            "libby_loans": 5,
+            "borrowbox_loans": 16,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 16,
+            "shared_titles": 0
+          },
+          {
+            "author": "Agatha Christie",
+            "total_loans": 13,
+            "unique_titles": 13,
+            "libby_loans": 4,
+            "borrowbox_loans": 9,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 9,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lucinda Riley",
+            "total_loans": 11,
+            "unique_titles": 11,
+            "libby_loans": 7,
+            "borrowbox_loans": 4,
+            "libby_unique_titles": 7,
+            "borrowbox_unique_titles": 4,
+            "shared_titles": 0
+          },
+          {
+            "author": "Ann Cleeves",
+            "total_loans": 9,
+            "unique_titles": 8,
+            "libby_loans": 3,
+            "borrowbox_loans": 6,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 6,
+            "shared_titles": 0
+          },
+          {
+            "author": "Anthony Horowitz",
+            "total_loans": 8,
+            "unique_titles": 7,
+            "libby_loans": 1,
+            "borrowbox_loans": 7,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 6,
+            "shared_titles": 0
+          },
+          {
+            "author": "Jane Austen",
+            "total_loans": 8,
+            "unique_titles": 5,
+            "libby_loans": 6,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          },
+          {
+            "author": "Julia Quinn",
+            "total_loans": 8,
+            "unique_titles": 5,
+            "libby_loans": 8,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 5,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Richard Osman",
+            "total_loans": 8,
+            "unique_titles": 6,
+            "libby_loans": 0,
+            "borrowbox_loans": 8,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 6,
+            "shared_titles": 0
+          },
+          {
+            "author": "Yvonne Vincent",
+            "total_loans": 7,
+            "unique_titles": 5,
+            "libby_loans": 7,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 5,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ],
+        "unique_titles": [
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 21,
+            "unique_titles": 20,
+            "libby_loans": 5,
+            "borrowbox_loans": 16,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 16,
+            "shared_titles": 0
+          },
+          {
+            "author": "Agatha Christie",
+            "total_loans": 13,
+            "unique_titles": 13,
+            "libby_loans": 4,
+            "borrowbox_loans": 9,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 9,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexander McCall Smith",
+            "total_loans": 23,
+            "unique_titles": 13,
+            "libby_loans": 5,
+            "borrowbox_loans": 18,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 11,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lucinda Riley",
+            "total_loans": 11,
+            "unique_titles": 11,
+            "libby_loans": 7,
+            "borrowbox_loans": 4,
+            "libby_unique_titles": 7,
+            "borrowbox_unique_titles": 4,
+            "shared_titles": 0
+          },
+          {
+            "author": "Ann Cleeves",
+            "total_loans": 9,
+            "unique_titles": 8,
+            "libby_loans": 3,
+            "borrowbox_loans": 6,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 6,
+            "shared_titles": 0
+          },
+          {
+            "author": "Anthony Horowitz",
+            "total_loans": 8,
+            "unique_titles": 7,
+            "libby_loans": 1,
+            "borrowbox_loans": 7,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 6,
+            "shared_titles": 0
+          },
+          {
+            "author": "Marian Keyes",
+            "total_loans": 6,
+            "unique_titles": 6,
+            "libby_loans": 2,
+            "borrowbox_loans": 4,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 4,
+            "shared_titles": 0
+          },
+          {
+            "author": "Richard Osman",
+            "total_loans": 8,
+            "unique_titles": 6,
+            "libby_loans": 0,
+            "borrowbox_loans": 8,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 6,
+            "shared_titles": 0
+          },
+          {
+            "author": "Tim Sullivan",
+            "total_loans": 6,
+            "unique_titles": 6,
+            "libby_loans": 6,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 6,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Jane Austen",
+            "total_loans": 8,
+            "unique_titles": 5,
+            "libby_loans": 6,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          }
+        ]
+      },
+      "Libby": {
+        "total_loans": [
+          {
+            "author": "Julia Quinn",
+            "total_loans": 8,
+            "unique_titles": 5,
+            "libby_loans": 8,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 5,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lucinda Riley",
+            "total_loans": 7,
+            "unique_titles": 7,
+            "libby_loans": 7,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 7,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Yvonne Vincent",
+            "total_loans": 7,
+            "unique_titles": 5,
+            "libby_loans": 7,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 5,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Isabelle Ronin",
+            "total_loans": 6,
+            "unique_titles": 1,
+            "libby_loans": 6,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Jane Austen",
+            "total_loans": 6,
+            "unique_titles": 4,
+            "libby_loans": 6,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Tim Sullivan",
+            "total_loans": 6,
+            "unique_titles": 6,
+            "libby_loans": 6,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 6,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexander McCall Smith",
+            "total_loans": 5,
+            "unique_titles": 2,
+            "libby_loans": 5,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Chris Colfer",
+            "total_loans": 5,
+            "unique_titles": 1,
+            "libby_loans": 5,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Dorothy L. Sayers",
+            "total_loans": 5,
+            "unique_titles": 3,
+            "libby_loans": 5,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 3,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 5,
+            "unique_titles": 4,
+            "libby_loans": 5,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ],
+        "unique_titles": [
+          {
+            "author": "Lucinda Riley",
+            "total_loans": 7,
+            "unique_titles": 7,
+            "libby_loans": 7,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 7,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Tim Sullivan",
+            "total_loans": 6,
+            "unique_titles": 6,
+            "libby_loans": 6,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 6,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Julia Quinn",
+            "total_loans": 8,
+            "unique_titles": 5,
+            "libby_loans": 8,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 5,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Yvonne Vincent",
+            "total_loans": 7,
+            "unique_titles": 5,
+            "libby_loans": 7,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 5,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Agatha Christie",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 4,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Jane Austen",
+            "total_loans": 6,
+            "unique_titles": 4,
+            "libby_loans": 6,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Joy Ellis",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 4,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 5,
+            "unique_titles": 4,
+            "libby_loans": 5,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "P. D. James",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 4,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Stephen Fry",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 4,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ]
+      },
+      "BorrowBox": {
+        "total_loans": [
+          {
+            "author": "Alexander McCall Smith",
+            "total_loans": 18,
+            "unique_titles": 11,
+            "libby_loans": 0,
+            "borrowbox_loans": 18,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 11,
+            "shared_titles": 0
+          },
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 16,
+            "unique_titles": 16,
+            "libby_loans": 0,
+            "borrowbox_loans": 16,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 16,
+            "shared_titles": 0
+          },
+          {
+            "author": "Agatha Christie",
+            "total_loans": 9,
+            "unique_titles": 9,
+            "libby_loans": 0,
+            "borrowbox_loans": 9,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 9,
+            "shared_titles": 0
+          },
+          {
+            "author": "Richard Osman",
+            "total_loans": 8,
+            "unique_titles": 6,
+            "libby_loans": 0,
+            "borrowbox_loans": 8,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 6,
+            "shared_titles": 0
+          },
+          {
+            "author": "Anthony Horowitz",
+            "total_loans": 7,
+            "unique_titles": 6,
+            "libby_loans": 0,
+            "borrowbox_loans": 7,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 6,
+            "shared_titles": 0
+          },
+          {
+            "author": "Ann Cleeves",
+            "total_loans": 6,
+            "unique_titles": 6,
+            "libby_loans": 0,
+            "borrowbox_loans": 6,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 6,
+            "shared_titles": 0
+          },
+          {
+            "author": "Felix Francis",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 0,
+            "borrowbox_loans": 4,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 4,
+            "shared_titles": 0
+          },
+          {
+            "author": "Liane Moriarty",
+            "total_loans": 4,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 4,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lucinda Riley",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 0,
+            "borrowbox_loans": 4,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 4,
+            "shared_titles": 0
+          },
+          {
+            "author": "Marian Keyes",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 0,
+            "borrowbox_loans": 4,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 4,
+            "shared_titles": 0
+          }
+        ],
+        "unique_titles": [
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 16,
+            "unique_titles": 16,
+            "libby_loans": 0,
+            "borrowbox_loans": 16,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 16,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexander McCall Smith",
+            "total_loans": 18,
+            "unique_titles": 11,
+            "libby_loans": 0,
+            "borrowbox_loans": 18,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 11,
+            "shared_titles": 0
+          },
+          {
+            "author": "Agatha Christie",
+            "total_loans": 9,
+            "unique_titles": 9,
+            "libby_loans": 0,
+            "borrowbox_loans": 9,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 9,
+            "shared_titles": 0
+          },
+          {
+            "author": "Ann Cleeves",
+            "total_loans": 6,
+            "unique_titles": 6,
+            "libby_loans": 0,
+            "borrowbox_loans": 6,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 6,
+            "shared_titles": 0
+          },
+          {
+            "author": "Anthony Horowitz",
+            "total_loans": 7,
+            "unique_titles": 6,
+            "libby_loans": 0,
+            "borrowbox_loans": 7,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 6,
+            "shared_titles": 0
+          },
+          {
+            "author": "Richard Osman",
+            "total_loans": 8,
+            "unique_titles": 6,
+            "libby_loans": 0,
+            "borrowbox_loans": 8,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 6,
+            "shared_titles": 0
+          },
+          {
+            "author": "Felix Francis",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 0,
+            "borrowbox_loans": 4,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 4,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lucinda Riley",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 0,
+            "borrowbox_loans": 4,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 4,
+            "shared_titles": 0
+          },
+          {
+            "author": "Marian Keyes",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 0,
+            "borrowbox_loans": 4,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 4,
+            "shared_titles": 0
+          },
+          {
+            "author": "Ben Aaronovitch",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          }
+        ]
+      }
+    },
+    "2021": {
+      "All platforms": {
+        "total_loans": [
+          {
+            "author": "Charles Todd",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Chris Colfer",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Julia Quinn",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Mark Twain",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Minette Walters",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "P. D. James",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Terry Pratchett",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Val McDermid",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ],
+        "unique_titles": [
+          {
+            "author": "Charles Todd",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Chris Colfer",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Julia Quinn",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Mark Twain",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Minette Walters",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "P. D. James",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Terry Pratchett",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Val McDermid",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ]
+      },
+      "Libby": {
+        "total_loans": [
+          {
+            "author": "Charles Todd",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Chris Colfer",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Julia Quinn",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Mark Twain",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Minette Walters",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "P. D. James",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Terry Pratchett",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Val McDermid",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ],
+        "unique_titles": [
+          {
+            "author": "Charles Todd",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Chris Colfer",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Julia Quinn",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Mark Twain",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Minette Walters",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "P. D. James",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Terry Pratchett",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Val McDermid",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ]
+      },
+      "BorrowBox": {
+        "total_loans": [],
+        "unique_titles": []
+      }
+    },
+    "2022": {
+      "All platforms": {
+        "total_loans": [
+          {
+            "author": "Alexander McCall Smith",
+            "total_loans": 5,
+            "unique_titles": 2,
+            "libby_loans": 5,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lucinda Riley",
+            "total_loans": 5,
+            "unique_titles": 5,
+            "libby_loans": 5,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 5,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Agatha Christie",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 4,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Chris Colfer",
+            "total_loans": 4,
+            "unique_titles": 1,
+            "libby_loans": 4,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 4,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Ann Cleeves",
+            "total_loans": 3,
+            "unique_titles": 2,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Jane Austen",
+            "total_loans": 3,
+            "unique_titles": 2,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Julia Quinn",
+            "total_loans": 3,
+            "unique_titles": 2,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Stephanie Evanovich",
+            "total_loans": 3,
+            "unique_titles": 2,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Bella Osborne",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ],
+        "unique_titles": [
+          {
+            "author": "Lucinda Riley",
+            "total_loans": 5,
+            "unique_titles": 5,
+            "libby_loans": 5,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 5,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Agatha Christie",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 4,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 4,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexander McCall Smith",
+            "total_loans": 5,
+            "unique_titles": 2,
+            "libby_loans": 5,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Ann Cleeves",
+            "total_loans": 3,
+            "unique_titles": 2,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Bella Osborne",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Dorothy L. Sayers",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Douglas Adams",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "F. Scott Fitzgerald",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "J. K. Rowling",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ]
+      },
+      "Libby": {
+        "total_loans": [
+          {
+            "author": "Alexander McCall Smith",
+            "total_loans": 5,
+            "unique_titles": 2,
+            "libby_loans": 5,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lucinda Riley",
+            "total_loans": 5,
+            "unique_titles": 5,
+            "libby_loans": 5,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 5,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Agatha Christie",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 4,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Chris Colfer",
+            "total_loans": 4,
+            "unique_titles": 1,
+            "libby_loans": 4,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 4,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Ann Cleeves",
+            "total_loans": 3,
+            "unique_titles": 2,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Jane Austen",
+            "total_loans": 3,
+            "unique_titles": 2,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Julia Quinn",
+            "total_loans": 3,
+            "unique_titles": 2,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Stephanie Evanovich",
+            "total_loans": 3,
+            "unique_titles": 2,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Bella Osborne",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ],
+        "unique_titles": [
+          {
+            "author": "Lucinda Riley",
+            "total_loans": 5,
+            "unique_titles": 5,
+            "libby_loans": 5,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 5,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Agatha Christie",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 4,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 4,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexander McCall Smith",
+            "total_loans": 5,
+            "unique_titles": 2,
+            "libby_loans": 5,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Ann Cleeves",
+            "total_loans": 3,
+            "unique_titles": 2,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Bella Osborne",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Dorothy L. Sayers",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Douglas Adams",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "F. Scott Fitzgerald",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "J. K. Rowling",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ]
+      },
+      "BorrowBox": {
+        "total_loans": [],
+        "unique_titles": []
+      }
+    },
+    "2023": {
+      "All platforms": {
+        "total_loans": [
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 10,
+            "unique_titles": 10,
+            "libby_loans": 0,
+            "borrowbox_loans": 10,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 10,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexander McCall Smith",
+            "total_loans": 8,
+            "unique_titles": 7,
+            "libby_loans": 0,
+            "borrowbox_loans": 8,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 7,
+            "shared_titles": 0
+          },
+          {
+            "author": "Ann Cleeves",
+            "total_loans": 6,
+            "unique_titles": 6,
+            "libby_loans": 0,
+            "borrowbox_loans": 6,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 6,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lucinda Riley",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 2,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Richard Osman",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 0,
+            "borrowbox_loans": 4,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 4,
+            "shared_titles": 0
+          },
+          {
+            "author": "Ben Aaronovitch",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Felix Francis",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Julia Quinn",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 3,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Marian Keyes",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Tirzah Price",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          }
+        ],
+        "unique_titles": [
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 10,
+            "unique_titles": 10,
+            "libby_loans": 0,
+            "borrowbox_loans": 10,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 10,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexander McCall Smith",
+            "total_loans": 8,
+            "unique_titles": 7,
+            "libby_loans": 0,
+            "borrowbox_loans": 8,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 7,
+            "shared_titles": 0
+          },
+          {
+            "author": "Ann Cleeves",
+            "total_loans": 6,
+            "unique_titles": 6,
+            "libby_loans": 0,
+            "borrowbox_loans": 6,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 6,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lucinda Riley",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 2,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Richard Osman",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 0,
+            "borrowbox_loans": 4,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 4,
+            "shared_titles": 0
+          },
+          {
+            "author": "Ben Aaronovitch",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Felix Francis",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Julia Quinn",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 3,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Marian Keyes",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Tirzah Price",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          }
+        ]
+      },
+      "Libby": {
+        "total_loans": [
+          {
+            "author": "Julia Quinn",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 3,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alan Bennett",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Isabel Allende",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lucinda Riley",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Barbara Nadel",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Deborah Masson",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Donald Thomas",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Georgette Heyer",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Harry Cole",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "James Heale",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ],
+        "unique_titles": [
+          {
+            "author": "Julia Quinn",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 3,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alan Bennett",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Isabel Allende",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lucinda Riley",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Barbara Nadel",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Deborah Masson",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Donald Thomas",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Georgette Heyer",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Harry Cole",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "James Heale",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ]
+      },
+      "BorrowBox": {
+        "total_loans": [
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 10,
+            "unique_titles": 10,
+            "libby_loans": 0,
+            "borrowbox_loans": 10,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 10,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexander McCall Smith",
+            "total_loans": 8,
+            "unique_titles": 7,
+            "libby_loans": 0,
+            "borrowbox_loans": 8,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 7,
+            "shared_titles": 0
+          },
+          {
+            "author": "Ann Cleeves",
+            "total_loans": 6,
+            "unique_titles": 6,
+            "libby_loans": 0,
+            "borrowbox_loans": 6,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 6,
+            "shared_titles": 0
+          },
+          {
+            "author": "Richard Osman",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 0,
+            "borrowbox_loans": 4,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 4,
+            "shared_titles": 0
+          },
+          {
+            "author": "Ben Aaronovitch",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Felix Francis",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Marian Keyes",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Tirzah Price",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Douglas Adams",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lucinda Riley",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          }
+        ],
+        "unique_titles": [
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 10,
+            "unique_titles": 10,
+            "libby_loans": 0,
+            "borrowbox_loans": 10,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 10,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexander McCall Smith",
+            "total_loans": 8,
+            "unique_titles": 7,
+            "libby_loans": 0,
+            "borrowbox_loans": 8,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 7,
+            "shared_titles": 0
+          },
+          {
+            "author": "Ann Cleeves",
+            "total_loans": 6,
+            "unique_titles": 6,
+            "libby_loans": 0,
+            "borrowbox_loans": 6,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 6,
+            "shared_titles": 0
+          },
+          {
+            "author": "Richard Osman",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 0,
+            "borrowbox_loans": 4,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 4,
+            "shared_titles": 0
+          },
+          {
+            "author": "Ben Aaronovitch",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Felix Francis",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Marian Keyes",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Tirzah Price",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Douglas Adams",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lucinda Riley",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          }
+        ]
+      }
+    },
+    "2024": {
+      "All platforms": {
+        "total_loans": [
+          {
+            "author": "Agatha Christie",
+            "total_loans": 6,
+            "unique_titles": 6,
+            "libby_loans": 0,
+            "borrowbox_loans": 6,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 6,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexander McCall Smith",
+            "total_loans": 6,
+            "unique_titles": 4,
+            "libby_loans": 0,
+            "borrowbox_loans": 6,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 4,
+            "shared_titles": 0
+          },
+          {
+            "author": "Tim Sullivan",
+            "total_loans": 6,
+            "unique_titles": 6,
+            "libby_loans": 6,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 6,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Stephen Fry",
+            "total_loans": 5,
+            "unique_titles": 4,
+            "libby_loans": 3,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 3,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 1
+          },
+          {
+            "author": "Joy Ellis",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 4,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Yvonne Vincent",
+            "total_loans": 4,
+            "unique_titles": 3,
+            "libby_loans": 4,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 3,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexandra Potter",
+            "total_loans": 3,
+            "unique_titles": 2,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Anthony Horowitz",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "David Baldacci",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 1,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Dorothy L. Sayers",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 3,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ],
+        "unique_titles": [
+          {
+            "author": "Agatha Christie",
+            "total_loans": 6,
+            "unique_titles": 6,
+            "libby_loans": 0,
+            "borrowbox_loans": 6,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 6,
+            "shared_titles": 0
+          },
+          {
+            "author": "Tim Sullivan",
+            "total_loans": 6,
+            "unique_titles": 6,
+            "libby_loans": 6,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 6,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexander McCall Smith",
+            "total_loans": 6,
+            "unique_titles": 4,
+            "libby_loans": 0,
+            "borrowbox_loans": 6,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 4,
+            "shared_titles": 0
+          },
+          {
+            "author": "Joy Ellis",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 4,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Stephen Fry",
+            "total_loans": 5,
+            "unique_titles": 4,
+            "libby_loans": 3,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 3,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 1
+          },
+          {
+            "author": "Anthony Horowitz",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "David Baldacci",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 1,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Dorothy L. Sayers",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 3,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Jane Austen",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 2,
+            "borrowbox_loans": 1,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          },
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          }
+        ]
+      },
+      "Libby": {
+        "total_loans": [
+          {
+            "author": "Tim Sullivan",
+            "total_loans": 6,
+            "unique_titles": 6,
+            "libby_loans": 6,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 6,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Joy Ellis",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 4,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Yvonne Vincent",
+            "total_loans": 4,
+            "unique_titles": 3,
+            "libby_loans": 4,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 3,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexandra Potter",
+            "total_loans": 3,
+            "unique_titles": 2,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Dorothy L. Sayers",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 3,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Isabelle Ronin",
+            "total_loans": 3,
+            "unique_titles": 1,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Stephen Fry",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 3,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Elin Hilderbrand",
+            "total_loans": 2,
+            "unique_titles": 1,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Frank Herbert",
+            "total_loans": 2,
+            "unique_titles": 1,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Jane Austen",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ],
+        "unique_titles": [
+          {
+            "author": "Tim Sullivan",
+            "total_loans": 6,
+            "unique_titles": 6,
+            "libby_loans": 6,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 6,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Joy Ellis",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 4,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 4,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Dorothy L. Sayers",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 3,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Stephen Fry",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 3,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Yvonne Vincent",
+            "total_loans": 4,
+            "unique_titles": 3,
+            "libby_loans": 4,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 3,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexandra Potter",
+            "total_loans": 3,
+            "unique_titles": 2,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Jane Austen",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Kennedy Fox",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Bonnie Garmus",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Bram Stoker",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ]
+      },
+      "BorrowBox": {
+        "total_loans": [
+          {
+            "author": "Agatha Christie",
+            "total_loans": 6,
+            "unique_titles": 6,
+            "libby_loans": 0,
+            "borrowbox_loans": 6,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 6,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexander McCall Smith",
+            "total_loans": 6,
+            "unique_titles": 4,
+            "libby_loans": 0,
+            "borrowbox_loans": 6,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 4,
+            "shared_titles": 0
+          },
+          {
+            "author": "Anthony Horowitz",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Dr Julie Smith",
+            "total_loans": 3,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          },
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "David Baldacci",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Holly Jackson",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Rick Riordan",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Stephen Fry",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexandra Benedict",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 1,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          }
+        ],
+        "unique_titles": [
+          {
+            "author": "Agatha Christie",
+            "total_loans": 6,
+            "unique_titles": 6,
+            "libby_loans": 0,
+            "borrowbox_loans": 6,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 6,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexander McCall Smith",
+            "total_loans": 6,
+            "unique_titles": 4,
+            "libby_loans": 0,
+            "borrowbox_loans": 6,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 4,
+            "shared_titles": 0
+          },
+          {
+            "author": "Anthony Horowitz",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "David Baldacci",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Holly Jackson",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Rick Riordan",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Stephen Fry",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexandra Benedict",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 1,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          },
+          {
+            "author": "Andrew Child",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 1,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          }
+        ]
+      }
+    },
+    "2025": {
+      "All platforms": {
+        "total_loans": [
+          {
+            "author": "Anthony Horowitz",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Stuart MacBride",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 1,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Yvonne Vincent",
+            "total_loans": 3,
+            "unique_titles": 2,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "C. J. Sansom",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Jennifer Lynn Barnes",
+            "total_loans": 2,
+            "unique_titles": 1,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Kazuo Ishiguro",
+            "total_loans": 2,
+            "unique_titles": 1,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Liane Moriarty",
+            "total_loans": 2,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lisa Jewell",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lucy Diamond",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          }
+        ],
+        "unique_titles": [
+          {
+            "author": "Anthony Horowitz",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Stuart MacBride",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 1,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "C. J. Sansom",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lisa Jewell",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lucy Diamond",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Richard Osman",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Rick Riordan",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "T. L. Huchu",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Yvonne Vincent",
+            "total_loans": 3,
+            "unique_titles": 2,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ]
+      },
+      "Libby": {
+        "total_loans": [
+          {
+            "author": "Yvonne Vincent",
+            "total_loans": 3,
+            "unique_titles": 2,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Jennifer Lynn Barnes",
+            "total_loans": 2,
+            "unique_titles": 1,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Kazuo Ishiguro",
+            "total_loans": 2,
+            "unique_titles": 1,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Andrew Lownie",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Dan Brown",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Dashiell Hammett",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Edmund de Waal",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Isabelle Ronin",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Jane Austen",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Jesse Sutanto",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ],
+        "unique_titles": [
+          {
+            "author": "Yvonne Vincent",
+            "total_loans": 3,
+            "unique_titles": 2,
+            "libby_loans": 3,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Andrew Lownie",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Dan Brown",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Dashiell Hammett",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Edmund de Waal",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Isabelle Ronin",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Jane Austen",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Jennifer Lynn Barnes",
+            "total_loans": 2,
+            "unique_titles": 1,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Jesse Sutanto",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "John Finnemore",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ]
+      },
+      "BorrowBox": {
+        "total_loans": [
+          {
+            "author": "Anthony Horowitz",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "C. J. Sansom",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Liane Moriarty",
+            "total_loans": 2,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lisa Jewell",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lucy Diamond",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Richard Osman",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Rick Riordan",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Stuart MacBride",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "T. L. Huchu",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          }
+        ],
+        "unique_titles": [
+          {
+            "author": "Anthony Horowitz",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "C. J. Sansom",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lisa Jewell",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lucy Diamond",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "M. C. Beaton",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Richard Osman",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Rick Riordan",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Stuart MacBride",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "T. L. Huchu",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Agatha Christie",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 1,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          }
+        ]
+      }
+    },
+    "2026": {
+      "All platforms": {
+        "total_loans": [
+          {
+            "author": "Sally Rooney",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 1,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexander McCall Smith",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Julian Barnes",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Jo Nesbø",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Liane Moriarty",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lucy Foley",
+            "total_loans": 2,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          },
+          {
+            "author": "Neil Lancaster",
+            "total_loans": 2,
+            "unique_titles": 1,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Val McDermid",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Agatha Christie",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 1,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexandra Potter",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 1,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          }
+        ],
+        "unique_titles": [
+          {
+            "author": "Sally Rooney",
+            "total_loans": 4,
+            "unique_titles": 4,
+            "libby_loans": 1,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexander McCall Smith",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Julian Barnes",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Jo Nesbø",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Liane Moriarty",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Val McDermid",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Agatha Christie",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 1,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexandra Potter",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 1,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          },
+          {
+            "author": "Anthony Horowitz",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 1,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          },
+          {
+            "author": "Chris Brookmyre",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ]
+      },
+      "Libby": {
+        "total_loans": [
+          {
+            "author": "Neil Lancaster",
+            "total_loans": 2,
+            "unique_titles": 1,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Val McDermid",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Chris Brookmyre",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Colleen Cambridge",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Dan Brown",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Frederick Forsyth",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Julia Quinn",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Sally Rooney",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "SenLinYu",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ],
+        "unique_titles": [
+          {
+            "author": "Val McDermid",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 2,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Chris Brookmyre",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Colleen Cambridge",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Dan Brown",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Frederick Forsyth",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Julia Quinn",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Neil Lancaster",
+            "total_loans": 2,
+            "unique_titles": 1,
+            "libby_loans": 2,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "Sally Rooney",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          },
+          {
+            "author": "SenLinYu",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 1,
+            "borrowbox_loans": 0,
+            "libby_unique_titles": 1,
+            "borrowbox_unique_titles": 0,
+            "shared_titles": 0
+          }
+        ]
+      },
+      "BorrowBox": {
+        "total_loans": [
+          {
+            "author": "Alexander McCall Smith",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Julian Barnes",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Sally Rooney",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Jo Nesbø",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Liane Moriarty",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Lucy Foley",
+            "total_loans": 2,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          },
+          {
+            "author": "Agatha Christie",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 1,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexandra Potter",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 1,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          },
+          {
+            "author": "Anthony Horowitz",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 1,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          },
+          {
+            "author": "Curtis Sittenfeld",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 1,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          }
+        ],
+        "unique_titles": [
+          {
+            "author": "Alexander McCall Smith",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Julian Barnes",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Sally Rooney",
+            "total_loans": 3,
+            "unique_titles": 3,
+            "libby_loans": 0,
+            "borrowbox_loans": 3,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 3,
+            "shared_titles": 0
+          },
+          {
+            "author": "Jo Nesbø",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Liane Moriarty",
+            "total_loans": 2,
+            "unique_titles": 2,
+            "libby_loans": 0,
+            "borrowbox_loans": 2,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 2,
+            "shared_titles": 0
+          },
+          {
+            "author": "Agatha Christie",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 1,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          },
+          {
+            "author": "Alexandra Potter",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 1,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          },
+          {
+            "author": "Anthony Horowitz",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 1,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          },
+          {
+            "author": "Curtis Sittenfeld",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 1,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          },
+          {
+            "author": "Gethin Roberts",
+            "total_loans": 1,
+            "unique_titles": 1,
+            "libby_loans": 0,
+            "borrowbox_loans": 1,
+            "libby_unique_titles": 0,
+            "borrowbox_unique_titles": 1,
+            "shared_titles": 0
+          }
+        ]
+      }
+    }
+  }
+}

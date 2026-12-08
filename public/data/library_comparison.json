@@ -1,0 +1,251 @@
+{
+  "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "all_time": {
+    "total_loans": 466,
+    "platforms": {
+      "Libby": {
+        "total_loans": 256,
+        "unique_titles": 209,
+        "unique_authors": 150,
+        "repeat_loans": 47,
+        "repeat_loan_rate": 18.36,
+        "loans_per_month": 4.41,
+        "recorded_months": 58,
+        "loan_share": 54.94,
+        "first_loan": "2021-11-26",
+        "last_loan": "2026-08-31",
+        "missing_authors": 0,
+        "excluded_author_records": 1
+      },
+      "BorrowBox": {
+        "total_loans": 210,
+        "unique_titles": 188,
+        "unique_authors": 109,
+        "repeat_loans": 22,
+        "repeat_loan_rate": 10.48,
+        "loans_per_month": 4.47,
+        "recorded_months": 47,
+        "loan_share": 45.06,
+        "first_loan": "2023-01-31",
+        "last_loan": "2026-11-01",
+        "missing_authors": 0,
+        "excluded_author_records": 0
+      }
+    }
+  },
+  "by_year": {
+    "2021": {
+      "total_loans": 9,
+      "platforms": {
+        "Libby": {
+          "total_loans": 9,
+          "unique_titles": 9,
+          "unique_authors": 9,
+          "repeat_loans": 0,
+          "repeat_loan_rate": 0.0,
+          "loans_per_month": 4.5,
+          "recorded_months": 2,
+          "loan_share": 100.0,
+          "first_loan": "2021-11-26",
+          "last_loan": "2021-12-27",
+          "missing_authors": 0,
+          "excluded_author_records": 0
+        },
+        "BorrowBox": {
+          "total_loans": 0,
+          "unique_titles": 0,
+          "unique_authors": 0,
+          "repeat_loans": 0,
+          "repeat_loan_rate": null,
+          "loans_per_month": null,
+          "recorded_months": 0,
+          "loan_share": 0.0,
+          "first_loan": null,
+          "last_loan": null,
+          "missing_authors": 0,
+          "excluded_author_records": 0
+        }
+      }
+    },
+    "2022": {
+      "total_loans": 143,
+      "platforms": {
+        "Libby": {
+          "total_loans": 143,
+          "unique_titles": 127,
+          "unique_authors": 106,
+          "repeat_loans": 16,
+          "repeat_loan_rate": 11.19,
+          "loans_per_month": 11.92,
+          "recorded_months": 12,
+          "loan_share": 100.0,
+          "first_loan": "2022-01-01",
+          "last_loan": "2022-12-28",
+          "missing_authors": 0,
+          "excluded_author_records": 0
+        },
+        "BorrowBox": {
+          "total_loans": 0,
+          "unique_titles": 0,
+          "unique_authors": 0,
+          "repeat_loans": 0,
+          "repeat_loan_rate": null,
+          "loans_per_month": null,
+          "recorded_months": 0,
+          "loan_share": 0.0,
+          "first_loan": null,
+          "last_loan": null,
+          "missing_authors": 0,
+          "excluded_author_records": 0
+        }
+      }
+    },
+    "2023": {
+      "total_loans": 103,
+      "platforms": {
+        "Libby": {
+          "total_loans": 24,
+          "unique_titles": 24,
+          "unique_authors": 20,
+          "repeat_loans": 0,
+          "repeat_loan_rate": 0.0,
+          "loans_per_month": 2.0,
+          "recorded_months": 12,
+          "loan_share": 23.3,
+          "first_loan": "2023-01-01",
+          "last_loan": "2023-12-11",
+          "missing_authors": 0,
+          "excluded_author_records": 0
+        },
+        "BorrowBox": {
+          "total_loans": 79,
+          "unique_titles": 77,
+          "unique_authors": 47,
+          "repeat_loans": 2,
+          "repeat_loan_rate": 2.53,
+          "loans_per_month": 6.58,
+          "recorded_months": 12,
+          "loan_share": 76.7,
+          "first_loan": "2023-01-31",
+          "last_loan": "2023-12-28",
+          "missing_authors": 0,
+          "excluded_author_records": 0
+        }
+      }
+    },
+    "2024": {
+      "total_loans": 108,
+      "platforms": {
+        "Libby": {
+          "total_loans": 50,
+          "unique_titles": 44,
+          "unique_authors": 27,
+          "repeat_loans": 6,
+          "repeat_loan_rate": 12.0,
+          "loans_per_month": 4.17,
+          "recorded_months": 12,
+          "loan_share": 46.3,
+          "first_loan": "2024-01-22",
+          "last_loan": "2024-12-26",
+          "missing_authors": 0,
+          "excluded_author_records": 0
+        },
+        "BorrowBox": {
+          "total_loans": 58,
+          "unique_titles": 54,
+          "unique_authors": 41,
+          "repeat_loans": 4,
+          "repeat_loan_rate": 6.9,
+          "loans_per_month": 4.83,
+          "recorded_months": 12,
+          "loan_share": 53.7,
+          "first_loan": "2024-01-12",
+          "last_loan": "2024-12-28",
+          "missing_authors": 0,
+          "excluded_author_records": 0
+        }
+      }
+    },
+    "2025": {
+      "total_loans": 58,
+      "platforms": {
+        "Libby": {
+          "total_loans": 19,
+          "unique_titles": 16,
+          "unique_authors": 14,
+          "repeat_loans": 3,
+          "repeat_loan_rate": 15.79,
+          "loans_per_month": 1.58,
+          "recorded_months": 12,
+          "loan_share": 32.76,
+          "first_loan": "2025-01-12",
+          "last_loan": "2025-12-19",
+          "missing_authors": 0,
+          "excluded_author_records": 1
+        },
+        "BorrowBox": {
+          "total_loans": 39,
+          "unique_titles": 38,
+          "unique_authors": 29,
+          "repeat_loans": 1,
+          "repeat_loan_rate": 2.56,
+          "loans_per_month": 3.25,
+          "recorded_months": 12,
+          "loan_share": 67.24,
+          "first_loan": "2025-01-06",
+          "last_loan": "2025-12-28",
+          "missing_authors": 0,
+          "excluded_author_records": 0
+        }
+      }
+    },
+    "2026": {
+      "total_loans": 45,
+      "platforms": {
+        "Libby": {
+          "total_loans": 11,
+          "unique_titles": 10,
+          "unique_authors": 9,
+          "repeat_loans": 1,
+          "repeat_loan_rate": 9.09,
+          "loans_per_month": 1.38,
+          "recorded_months": 8,
+          "loan_share": 24.44,
+          "first_loan": "2026-02-21",
+          "last_loan": "2026-08-31",
+          "missing_authors": 0,
+          "excluded_author_records": 0
+        },
+        "BorrowBox": {
+          "total_loans": 34,
+          "unique_titles": 33,
+          "unique_authors": 25,
+          "repeat_loans": 1,
+          "repeat_loan_rate": 2.94,
+          "loans_per_month": 3.09,
+          "recorded_months": 11,
+          "loan_share": 75.56,
+          "first_loan": "2026-01-04",
+          "last_loan": "2026-11-01",
+          "missing_authors": 0,
+          "excluded_author_records": 0
+        }
+      }
+    }
+  },
+  "definitions": {
+    "unique_titles": "Distinct combinations of normalised titles and author credits; not works verified by ISBN.",
+    "unique_authors": "Distinct individual authors using the same normalisation and contributor rules as Plot 3.",
+    "repeat_loan_rate": "Percentage of borrowing events beyond the first loan of each identified book within the selected period and platform.",
+    "loans_per_month": "Loans divided by calendar months within the platform's first-to-last recorded loan span, intersected with the selected year; includes zero-loan and partial months.",
+    "excluded_author_records": "Records without eligible author credits after author normalisation.",
+    "missing_rates": "null indicates an undefined rate, not zero."
+  }
+}
